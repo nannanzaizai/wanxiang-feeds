@@ -2,147 +2,133 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "36氪",
  "home_page_url": "https://m.36kr.com/hot-list-m",
- "description": "36氪热榜（via DailyHotApi · 生成于 2026-11-29 02:32:22）",
+ "description": "36氪热榜（via DailyHotApi · 生成于 2026-11-29 10:53:19）",
  "items": [
-  {
-   "id": "36kr-4088895210158473",
-   "url": "https://www.36kr.com/p/4088895210158473",
-   "title": "卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_24b1dc3020954c03a0e2a95e08c91183@000000@ai_oswg167952oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4088907395070594",
-   "url": "https://www.36kr.com/p/4088907395070594",
-   "title": "奥特曼宣布：OpenAI推出隐私推理，GPT-6.2修正额度错误，开发者却怒了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_ad3f260adc1d4b0eaf1aa0c8dbaf9380@000000@ai_oswg294454oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4088895506971012",
-   "url": "https://www.36kr.com/p/4088895506971012",
-   "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_204ed7531d374316aa31bb7ffe8a0e99@000000@ai_oswg299495oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4088849784256902",
-   "url": "https://www.36kr.com/p/4088849784256902",
-   "title": "美团想起来自己是开公司的了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_d09e8e2cc5ee47718a78300c3d1a741e@000000@ai_oswg177989oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4089002247977346",
-   "url": "https://www.36kr.com/p/4089002247977346",
-   "title": "日均12元的酒店早餐自助，快被精明打工人吃成食堂了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_5607e4a97158414eb9da61274ed39c23@000000@ai_oswg176223oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4088693903636872",
-   "url": "https://www.36kr.com/p/4088693903636872",
-   "title": "全网疯传的“弗雷尔卓德神曲”，成了十一月最神秘的东北接头暗号",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_dcacbcd5296040889358e273c2a0c6c7@000000@ai_oswg156154oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4089197345421957",
-   "url": "https://www.36kr.com/p/4089197345421957",
-   "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_513450c8ca764d17bb2ca8062c83eead@000000_oswg22811oswg900oswg383_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4088824214796678",
-   "url": "https://www.36kr.com/p/4088824214796678",
-   "title": "12人挤毛坯房、洗衣机还要付费，三只松鼠致歉",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_1991398ce0b04ed18e6bb3ffe03f20eb@000000@ai_oswg319074oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4088937164913285",
-   "url": "https://www.36kr.com/p/4088937164913285",
-   "title": "独宠“小儿子”的茅台，终于让黄牛集体破防了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_366d8a68e45148dd93a36163dc7311ed@000000@ai_oswg240670oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4089194455513731",
-   "url": "https://www.36kr.com/p/4089194455513731",
-   "title": "融资数百万美金，未来序列想让人人拥有自己的AI互动游戏",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_aa8baefa822e44c3b54b433397a7f27c@000000_oswg28374oswg383oswg383_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4088790119332482",
-   "url": "https://www.36kr.com/p/4088790119332482",
-   "title": "如果恐龙发展出了工业文明，我们怎么知道？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_44f9ba4e603f44c5abe14e92b08105e4@000000@ai_oswg190988oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
   {
    "id": "36kr-4089413855164800",
    "url": "https://www.36kr.com/p/4089413855164800",
    "title": "最新：黎曼猜想证明通过独立验证！",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_85526d7bc16c412eb162620529fb168d@000000@ai_oswg177259oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4088950412098182",
-   "url": "https://www.36kr.com/p/4088950412098182",
-   "title": "SK海力士单季人均2.3亿韩元，存储双雄奖金发疯了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_eabfb965b8a34c29ac3ddd1dd2068287@000000@ai_oswg196661oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4089146976909959",
-   "url": "https://www.36kr.com/p/4089146976909959",
-   "title": "把增长做实：餐饮商家的经营链路正在被重写",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_11fa125a09714a15b24d7cccf0500499@000000_oswg70138oswg900oswg382_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4089444677024135",
-   "url": "https://www.36kr.com/p/4089444677024135",
-   "title": "人再笨还当不了英伟达CEO吗？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_7b531d8d2f0349789eeb30c797a89f81@6100851_oswg583673oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4087673046669187",
-   "url": "https://www.36kr.com/p/4087673046669187",
-   "title": "SHEIN破发三个月，估值修复拐点已至？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261127/v2_336de31ac4b644daa3ead254f79a39d4@6455913_oswg573114oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4089044870003074",
-   "url": "https://www.36kr.com/p/4089044870003074",
-   "title": "鸿鹄未来能源联合创始人&CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 | 36氪 2026WISE商业之王大会",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_d8037fb8d1bc4553b381657030fadc5a@6301044_oswg561688oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4055282105815940",
-   "url": "https://www.36kr.com/p/4055282105815940",
-   "title": "你的神经系统是不是已经透支了？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261104/v2_91dd8fa9708040c2ae4d6f6a49c5e0a7@5382598_oswg169837oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
-  },
-  {
-   "id": "36kr-4089262770207111",
-   "url": "https://www.36kr.com/p/4089262770207111",
-   "title": "中年人的心酸，是从随身带药开始的",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_4e524eb431534e6bbb8a4473be9958d6@6100851_oswg542098oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
   },
   {
    "id": "36kr-4090178760800647",
    "url": "https://www.36kr.com/p/4090178760800647",
    "title": "后 AI 时代，那些从未用过 AI 的人",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_15e8007f806b4a9288f23f059b82060a@6100851_oswg400285oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sun, 29 Nov 2026 02:32:22 GMT"
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090203030649479",
+   "url": "https://www.36kr.com/p/4090203030649479",
+   "title": "Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_0a442a84c8e54a5ab0bc0c5421239617@6100851_oswg924159oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4089444677024135",
+   "url": "https://www.36kr.com/p/4089444677024135",
+   "title": "人再笨还当不了英伟达CEO吗？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_7b531d8d2f0349789eeb30c797a89f81@6100851_oswg583673oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4089262770207111",
+   "url": "https://www.36kr.com/p/4089262770207111",
+   "title": "中年人的心酸，是从随身带药开始的",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_4e524eb431534e6bbb8a4473be9958d6@6100851_oswg542098oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090360491244169",
+   "url": "https://www.36kr.com/p/4090360491244169",
+   "title": "DeepSeek成了知乎的答案",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_e682170976874f93a5bf84a910b8b049@6100851_oswg314048oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4089344380655237",
+   "url": "https://www.36kr.com/p/4089344380655237",
+   "title": "全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261128/v2_f538d3cf0fa040b583c7afec3fbe6dcf@1547419282_oswg132877oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4055282105815940",
+   "url": "https://www.36kr.com/p/4055282105815940",
+   "title": "你的神经系统是不是已经透支了？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261104/v2_91dd8fa9708040c2ae4d6f6a49c5e0a7@5382598_oswg169837oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090141857331593",
+   "url": "https://www.36kr.com/p/4090141857331593",
+   "title": "一天狂揽252亿，GTA6被中国人玩成了「过家家」？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_7928675112e34e5d8f053305cc3e54be@000000@ai_oswg136769oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4089438803704192",
+   "url": "https://www.36kr.com/p/4089438803704192",
+   "title": "湖南兄弟在东莞创业，把鞋厂干到IPO，一年收入58亿",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_a2991b3f30b2412ba8072f94c385f780@6100851_oswg1106431oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090151222246018",
+   "url": "https://www.36kr.com/p/4090151222246018",
+   "title": "卖OA 软件最后都成了包工头",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_9199227de48c445bb9f13770b71a18a5@000000@ai_oswg170334oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4089530039686787",
+   "url": "https://www.36kr.com/p/4089530039686787",
+   "title": "当秒回消息成为一种职场表演",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_8add71e3827d47bc84f938e857ec4d50@6100851_oswg1185929oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090165970762116",
+   "url": "https://www.36kr.com/p/4090165970762116",
+   "title": "奶茶杯塞进整颗糖葫芦，这届草莓季怎么都在“做固体”？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_a0d3f9a743184efcb4c0f4d25812341b@000000@ai_oswg193046oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090559552748169",
+   "url": "https://www.36kr.com/p/4090559552748169",
+   "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_5a6281836510483188ffc2cccbc53f45@000000_oswg62649oswg1280oswg544_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090318270904968",
+   "url": "https://www.36kr.com/p/4090318270904968",
+   "title": "车企都在喊难，供应商扛着“隐形账期”一声没吭",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_3d39f6060261445a8e8c6a3ac3974050@000000@ai_oswg335396oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090268849682819",
+   "url": "https://www.36kr.com/p/4090268849682819",
+   "title": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_87889df316f04d6687f612fce27285bb@000000@ai_oswg248568oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090358778018434",
+   "url": "https://www.36kr.com/p/4090358778018434",
+   "title": "中国公司全球化周报｜商米发布商业物理AI L1-L5分级体系 / 淘宝成为韩国增速最快的电商平台",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_b8d5670c54844027a366e45cb85ea906@11918142_oswg322616oswg600oswg400_img_png\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
+  },
+  {
+   "id": "36kr-4090401102805637",
+   "url": "https://www.36kr.com/p/4090401102805637",
+   "title": "墨奇智能首发MORPHI Sense Kit 无本体数采方案，破题具身数据高质量供给",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261129/v2_963485863133430695ece3fe15eb9de5@6062546_oswg1055608oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 29 Nov 2026 10:53:19 GMT"
   }
  ]
 }
