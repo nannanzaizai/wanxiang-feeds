@@ -2,147 +2,147 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "澎湃新闻",
  "home_page_url": "https://www.thepaper.cn/",
- "description": "澎湃热榜（via DailyHotApi · 生成于 2026-12-04 17:19:21）",
+ "description": "澎湃热榜（via DailyHotApi · 生成于 2026-12-05 00:06:21）",
  "items": [
+  {
+   "id": "thepaper-34624973",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34624973",
+   "title": "言短意长｜提倡“晚十点不作业”，更要熔断心底的分数焦虑",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796379811452_82ys5a_1796379822498.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
   {
    "id": "thepaper-34623627",
    "url": "https://www.thepaper.cn/newsDetail_forward_34623627",
    "title": "通过“闲鱼”等二手交易平台出售闲置物品是否需缴纳个税？官方回应",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796367897654_xDF84n_1796367897891.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
   },
   {
    "id": "thepaper-34623212",
    "url": "https://www.thepaper.cn/newsDetail_forward_34623212",
    "title": "香港名媛蔡天凤遇害案宣判，法官斥凶手“不只是谋杀，是屠杀”",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796362909050_tAbwK5_1796362909283.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34618910",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34618910",
-   "title": "冷门绝学在上海｜千年前的契丹文，陈晓伟只想多认几个字",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796306557539_AixbMD_1796306557754.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
   },
   {
    "id": "thepaper-34624584",
    "url": "https://www.thepaper.cn/newsDetail_forward_34624584",
    "title": "证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》征求意见",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796376754633_pthr2d_1796376754807.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
   },
   {
    "id": "thepaper-34616933",
    "url": "https://www.thepaper.cn/newsDetail_forward_34616933",
    "title": "AI作弊下的“考试共和国”怪象：高分者被迫自证、失利者陷入虚无",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796296063217_mHmjkd_1796296063441.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
   },
   {
    "id": "thepaper-34617169",
    "url": "https://www.thepaper.cn/newsDetail_forward_34617169",
    "title": "“学术假人”现形记",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796294381075_Q4Nj2Y_1796294381291.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34616146",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34616146",
-   "title": "山西一男子取保候审后持箭杀害陌生司机：经鉴定涉案时伴精神病性躁狂，案件即将开庭",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796286005868_PnawhS_1796286006252.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34622195",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34622195",
-   "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796350496219_aENhtZ_1796350496358.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34622261",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34622261",
-   "title": "纽约华裔厨师遇袭画面曝光：从地铁车厢被追打到站台，倒地后头部遭踩踏",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796351791364_ENfi77_1796351791690.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34608322",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34608322",
-   "title": "兴业银行员工被指套路客户向第三人借贷，泰州金融监管分局：已对该行采取监管措施",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796202716027_ZhYtxX_1796202716222.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34613757",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34613757",
-   "title": "经纬度｜不能只看见岗位替代，看不见 AI 带来的就业重构",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796267348696_C2n1wk_1796267349013.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34615269",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34615269",
-   "title": "马上评｜舆论场中悬置真相的“传闻”为何越来越多了",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796277216435_Whyz8m_1796277216633.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34624973",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34624973",
-   "title": "言短意长｜提倡“晚十点不作业”，更要熔断心底的分数焦虑",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796379811452_82ys5a_1796379822498.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34623739",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34623739",
-   "title": "两部门：划定涉企收费违法红线，明确禁止“变通”乱收费行为",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796370183690_6De3Cc_1796370183779.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34622799",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34622799",
-   "title": "两部门出台新规，向涉企乱收费说“不”",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796357585144_iy6i35_1796357585312.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34622685",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34622685",
-   "title": "顺丰集团回应子公司被暂停军采资格：成立工作组，依规提交申诉",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796356283970_5HRnZK_1796356284074.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34625328",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34625328",
-   "title": "疑似《封燕然山铭》私拓本现身拍卖预展，相关机构：会调查来源",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796382958492_bZyRJR_1796382958714.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34624343",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34624343",
-   "title": "俄一核研究中心发生“紧急情况”致5人死亡，火灾已被扑灭",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796374609470_4rXZK1_1796374609654.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
-  },
-  {
-   "id": "thepaper-34622693",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34622693",
-   "title": "于海田、常戍任山东省委常委",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796356870268_WaT1pn_1796356959284.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
   },
   {
    "id": "thepaper-34608859",
    "url": "https://www.thepaper.cn/newsDetail_forward_34608859",
    "title": "大学应有的模样｜AI时代，教育还剩下什么不可让渡的内核",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796210180201_4NccJA_1796210180378.jpg\" />",
-   "date_published": "Fri, 04 Dec 2026 17:19:21 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34624982",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34624982",
+   "title": "国家文物局成功追索中国被盗文物",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796380677441_wRrmdZ_1796380677723.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34616146",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34616146",
+   "title": "山西一男子取保候审后持箭杀害陌生司机：经鉴定涉案时伴精神病性躁狂，案件即将开庭",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796286005868_PnawhS_1796286006252.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34622195",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34622195",
+   "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796350496219_aENhtZ_1796350496358.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34622261",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34622261",
+   "title": "纽约华裔厨师遇袭画面曝光：从地铁车厢被追打到站台，倒地后头部遭踩踏",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796351791364_ENfi77_1796351791690.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34608322",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34608322",
+   "title": "兴业银行员工被指套路客户向第三人借贷，泰州金融监管分局：已对该行采取监管措施",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796202716027_ZhYtxX_1796202716222.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34625328",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34625328",
+   "title": "疑似《封燕然山铭》私拓本现身拍卖预展，相关机构：会调查来源",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796382958492_bZyRJR_1796382958714.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34616528",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34616528",
+   "title": "宏亮瞻局｜“三十而立”，中国航展的腾飞之路（下）",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796289117762_8QZKZa_1796289118046.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34625768",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34625768",
+   "title": "德国前总理：美国在意分化欧洲，欧洲不能无条件顺从",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796387730566_EMxrjZ_1796387730566.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34625777",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34625777",
+   "title": "击败马拉维女足斩获三连胜，中国女足全胜夺得永川女足赛冠军",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796390910991_CPAFAF_1796390911202.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34625759",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34625759",
+   "title": "农夫山泉控股股东向钱塘教育基金会捐赠市值约100亿元H股，资助钱塘大学（暂名）建设运营",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796387385247_FjH2PW_1796387385441.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34421660",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34421660",
+   "title": "加密货币先破防了！AI离攻破密码学还有多远？",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796390636622_RiSeJZ_1796390636805.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34613757",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34613757",
+   "title": "经纬度｜不能只看见岗位替代，看不见 AI 带来的就业重构",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796267348696_C2n1wk_1796267349013.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
+  },
+  {
+   "id": "thepaper-34615269",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34615269",
+   "title": "马上评｜舆论场中悬置真相的“传闻”为何越来越多了",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1796277216435_Whyz8m_1796277216633.jpg\" />",
+   "date_published": "Sat, 05 Dec 2026 00:06:21 GMT"
   }
  ]
 }

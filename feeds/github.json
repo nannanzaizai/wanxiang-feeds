@@ -2,77 +2,77 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-04 17:19:13）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-05 00:06:13）",
  "items": [
   {
    "id": "github-0",
    "url": "https://github.com/mattpocock/skills",
    "title": "skills",
    "content_html": "<p>Skills for Real Engineers. Straight from my .agents directory.</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   },
   {
    "id": "github-1",
    "url": "https://github.com/bitcoin/bitcoin",
    "title": "bitcoin",
    "content_html": "<p>Bitcoin Core integration/staging tree</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   },
   {
    "id": "github-2",
    "url": "https://github.com/thesysdev/openui",
    "title": "openui",
    "content_html": "<p>The Open Standard for Generative UI</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   },
   {
    "id": "github-3",
    "url": "https://github.com/andrewyng/openworker",
    "title": "openworker",
    "content_html": "<p>openworker</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   },
   {
    "id": "github-4",
    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
    "title": "ciencia-da-computacao",
    "content_html": "<p>🎓 Um caminho para a educação autodidata em Ciência da Computação!</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   },
   {
    "id": "github-5",
    "url": "https://github.com/ravindu644/Droidspaces-OSS",
    "title": "Droidspaces-OSS",
    "content_html": "<p>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   },
   {
    "id": "github-6",
    "url": "https://github.com/Infisical/infisical",
    "title": "infisical",
    "content_html": "<p>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/cursor/plugins",
    "title": "plugins",
    "content_html": "<p>Cursor plugin specification and official plugins</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   },
   {
    "id": "github-8",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "title": "chrome-devtools-mcp",
    "content_html": "<p>Chrome DevTools for coding agents</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   },
   {
    "id": "github-9",
    "url": "https://github.com/TauricResearch/TradingAgents",
    "title": "TradingAgents",
    "content_html": "<p>TradingAgents: Towards Agentic Finance Research</p>",
-   "date_published": "Fri, 04 Dec 2026 17:19:13 GMT"
+   "date_published": "Sat, 05 Dec 2026 00:06:13 GMT"
   }
  ]
 }
