@@ -2,91 +2,91 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-06 21:27:20）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-07 02:48:49）",
  "items": [
   {
    "id": "github-0",
    "url": "https://github.com/Niko1221/Strata",
    "title": "Strata",
    "content_html": "<p>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-1",
    "url": "https://github.com/bitcoin/bitcoin",
    "title": "bitcoin",
    "content_html": "<p>Bitcoin Core integration/staging tree</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-2",
    "url": "https://github.com/andrewyng/openworker",
    "title": "openworker",
    "content_html": "<p>openworker</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-3",
    "url": "https://github.com/jundot/omlx",
    "title": "omlx",
    "content_html": "<p>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-4",
-   "url": "https://github.com/Infisical/infisical",
-   "title": "infisical",
-   "content_html": "<p>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "url": "https://github.com/jesdga95/basalt",
+   "title": "basalt",
+   "content_html": "<p>Local inference engine optimized for NVIDIA Blackwell</p>",
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-5",
-   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-   "title": "chrome-devtools-mcp",
-   "content_html": "<p>Chrome DevTools for coding agents</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "url": "https://github.com/Infisical/infisical",
+   "title": "infisical",
+   "content_html": "<p>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</p>",
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-6",
-   "url": "https://github.com/debpalash/VoiceStudio",
-   "title": "VoiceStudio",
-   "content_html": "<p>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "title": "chrome-devtools-mcp",
+   "content_html": "<p>Chrome DevTools for coding agents</p>",
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/RinDig/icm-architect",
    "title": "icm-architect",
    "content_html": "<p>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-8",
    "url": "https://github.com/unslothai/unsloth",
    "title": "unsloth",
    "content_html": "<p>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-9",
    "url": "https://github.com/thesysdev/openui",
    "title": "openui",
    "content_html": "<p>The Open Standard for Generative UI</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-10",
    "url": "https://github.com/ArnasDon/wacrm",
    "title": "wacrm",
    "content_html": "<p>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   },
   {
    "id": "github-11",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "title": "Decepticon",
    "content_html": "<p>Autonomous Hacking Agent for Red Team</p>",
-   "date_published": "Sun, 06 Dec 2026 21:27:20 GMT"
+   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
   }
  ]
 }
