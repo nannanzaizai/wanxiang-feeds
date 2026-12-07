@@ -2,91 +2,119 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-07 02:48:49）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-07 12:59:35）",
  "items": [
   {
    "id": "github-0",
-   "url": "https://github.com/Niko1221/Strata",
-   "title": "Strata",
-   "content_html": "<p>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
-  },
-  {
-   "id": "github-1",
-   "url": "https://github.com/bitcoin/bitcoin",
-   "title": "bitcoin",
-   "content_html": "<p>Bitcoin Core integration/staging tree</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
-  },
-  {
-   "id": "github-2",
-   "url": "https://github.com/andrewyng/openworker",
-   "title": "openworker",
-   "content_html": "<p>openworker</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
-  },
-  {
-   "id": "github-3",
-   "url": "https://github.com/jundot/omlx",
-   "title": "omlx",
-   "content_html": "<p>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
-  },
-  {
-   "id": "github-4",
-   "url": "https://github.com/jesdga95/basalt",
-   "title": "basalt",
-   "content_html": "<p>Local inference engine optimized for NVIDIA Blackwell</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
-  },
-  {
-   "id": "github-5",
-   "url": "https://github.com/Infisical/infisical",
-   "title": "infisical",
-   "content_html": "<p>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
-  },
-  {
-   "id": "github-6",
-   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-   "title": "chrome-devtools-mcp",
-   "content_html": "<p>Chrome DevTools for coding agents</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
-  },
-  {
-   "id": "github-7",
    "url": "https://github.com/RinDig/icm-architect",
    "title": "icm-architect",
    "content_html": "<p>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
   },
   {
-   "id": "github-8",
-   "url": "https://github.com/unslothai/unsloth",
-   "title": "unsloth",
-   "content_html": "<p>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
+   "id": "github-1",
+   "url": "https://github.com/Niko1221/Strata",
+   "title": "Strata",
+   "content_html": "<p>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
   },
   {
-   "id": "github-9",
+   "id": "github-2",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "title": "bitcoin",
+   "content_html": "<p>Bitcoin Core integration/staging tree</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-3",
    "url": "https://github.com/thesysdev/openui",
    "title": "openui",
    "content_html": "<p>The Open Standard for Generative UI</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-4",
+   "url": "https://github.com/Infisical/infisical",
+   "title": "infisical",
+   "content_html": "<p>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-5",
+   "url": "https://github.com/jesdga95/basalt",
+   "title": "basalt",
+   "content_html": "<p>Local inference engine optimized for NVIDIA Blackwell</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-6",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "title": "magnitude",
+   "content_html": "<p>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-7",
+   "url": "https://github.com/unslothai/unsloth",
+   "title": "unsloth",
+   "content_html": "<p>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-8",
+   "url": "https://github.com/jundot/omlx",
+   "title": "omlx",
+   "content_html": "<p>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-9",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "title": "awesome-remote-job",
+   "content_html": "<p>A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
   },
   {
    "id": "github-10",
-   "url": "https://github.com/ArnasDon/wacrm",
-   "title": "wacrm",
-   "content_html": "<p>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
+   "url": "https://github.com/flectar/mail",
+   "title": "mail",
+   "content_html": "<p>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
   },
   {
    "id": "github-11",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "title": "OpenCLI",
+   "content_html": "<p>Make Any Website into CLI & Use your logged-in browser by AI agent.</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-12",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "title": "chrome-devtools-mcp",
+   "content_html": "<p>Chrome DevTools for coding agents</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-13",
+   "url": "https://github.com/avelino/awesome-go",
+   "title": "awesome-go",
+   "content_html": "<p>A curated list of awesome Go frameworks, libraries and software</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-14",
+   "url": "https://github.com/tt-a1i/archify",
+   "title": "archify",
+   "content_html": "<p>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p>",
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
+  },
+  {
+   "id": "github-15",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "title": "Decepticon",
    "content_html": "<p>Autonomous Hacking Agent for Red Team</p>",
-   "date_published": "Mon, 07 Dec 2026 02:48:49 GMT"
+   "date_published": "Mon, 07 Dec 2026 12:59:35 GMT"
   }
  ]
 }
