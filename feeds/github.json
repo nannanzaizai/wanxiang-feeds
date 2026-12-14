@@ -2,91 +2,98 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-13 23:39:36）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-14 13:35:13）",
  "items": [
   {
    "id": "github-0",
-   "url": "https://github.com/mksglu/context-mode",
-   "title": "context-mode",
-   "content_html": "<p>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
+   "url": "https://github.com/heygen-com/hyperframes",
+   "title": "hyperframes",
+   "content_html": "<p>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
   },
   {
    "id": "github-1",
-   "url": "https://github.com/DietrichGebert/ponytail",
-   "title": "ponytail",
-   "content_html": "<p>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
+   "url": "https://github.com/mksglu/context-mode",
+   "title": "context-mode",
+   "content_html": "<p>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
   },
   {
    "id": "github-2",
-   "url": "https://github.com/cloudflare/security-audit-skill",
-   "title": "security-audit-skill",
-   "content_html": "<p>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
-  },
-  {
-   "id": "github-3",
-   "url": "https://github.com/twobirdsfly/Hentai-Park",
-   "title": "Hentai-Park",
-   "content_html": "<p>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
-  },
-  {
-   "id": "github-4",
-   "url": "https://github.com/koala73/worldmonitor",
-   "title": "worldmonitor",
-   "content_html": "<p>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
-  },
-  {
-   "id": "github-5",
-   "url": "https://github.com/KeygraphHQ/shannon",
-   "title": "shannon",
-   "content_html": "<p>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
-  },
-  {
-   "id": "github-6",
-   "url": "https://github.com/AlexsJones/llmfit",
-   "title": "llmfit",
-   "content_html": "<p>Hundreds of models & providers. One command to find what runs on your hardware.</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
-  },
-  {
-   "id": "github-7",
-   "url": "https://github.com/NousResearch/hermes-agent",
-   "title": "hermes-agent",
-   "content_html": "<p>The agent that grows with you</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
-  },
-  {
-   "id": "github-8",
-   "url": "https://github.com/shiyu-coder/Kronos",
-   "title": "Kronos",
-   "content_html": "<p>Kronos: A Foundation Model for the Language of Financial Markets</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
-  },
-  {
-   "id": "github-9",
-   "url": "https://github.com/MervinPraison/PraisonAI",
-   "title": "PraisonAI",
-   "content_html": "<p>Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
-  },
-  {
-   "id": "github-10",
-   "url": "https://github.com/antoniaci/blackbird",
-   "title": "blackbird",
-   "content_html": "<p>An OSINT tool to search for accounts by username and email in social networks.</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
-  },
-  {
-   "id": "github-11",
    "url": "https://github.com/abhinavxd/libredesk",
    "title": "libredesk",
    "content_html": "<p>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</p>",
-   "date_published": "Sun, 13 Dec 2026 23:39:36 GMT"
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-3",
+   "url": "https://github.com/horizon-rust/horizon",
+   "title": "horizon",
+   "content_html": "<p>Minecraft 26.3 rewritten in Rust.</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-4",
+   "url": "https://github.com/openai/skills",
+   "title": "skills",
+   "content_html": "<p>Skills Catalog for Codex</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-5",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "title": "free-claude-code",
+   "content_html": "<p>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-6",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "title": "Hentai-Park",
+   "content_html": "<p>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-7",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "title": "llmfit",
+   "content_html": "<p>Hundreds of models & providers. One command to find what runs on your hardware.</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-8",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "title": "shannon",
+   "content_html": "<p>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-9",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "title": "hermes-agent",
+   "content_html": "<p>The agent that grows with you</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-10",
+   "url": "https://github.com/qbittorrent/qBittorrent",
+   "title": "qBittorrent",
+   "content_html": "<p>qBittorrent BitTorrent client</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-11",
+   "url": "https://github.com/openai/openai-cookbook",
+   "title": "openai-cookbook",
+   "content_html": "<p>Examples and guides for using the OpenAI API</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
+  },
+  {
+   "id": "github-12",
+   "url": "https://github.com/Genymobile/scrcpy",
+   "title": "scrcpy",
+   "content_html": "<p>Display and control your Android device</p>",
+   "date_published": "Mon, 14 Dec 2026 13:35:13 GMT"
   }
  ]
 }
