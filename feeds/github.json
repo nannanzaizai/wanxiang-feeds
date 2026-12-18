@@ -2,84 +2,84 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-17 21:02:58）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-18 00:22:26）",
  "items": [
   {
    "id": "github-0",
    "url": "https://github.com/openai/plugins",
    "title": "plugins",
    "content_html": "<p>OpenAI Plugins</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-1",
    "url": "https://github.com/mattpocock/skills",
    "title": "skills",
    "content_html": "<p>Skills for Real Engineers. Straight from my .agents directory.</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-2",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "title": "claude-code-best-practice",
    "content_html": "<p>from vibe coding to agentic engineering - practice makes claude perfect</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-3",
    "url": "https://github.com/google-gemini/gemini-skills",
    "title": "gemini-skills",
    "content_html": "<p>Skills for the Gemini API, SDK and model/agent interactions</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-4",
    "url": "https://github.com/danieldaeschle/rusty-teams",
    "title": "rusty-teams",
    "content_html": "<p>A fast, native Microsoft Teams chat client.</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-5",
    "url": "https://github.com/gofiber/fiber",
    "title": "fiber",
    "content_html": "<p>⚡️ Express inspired web framework written in Go</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-6",
    "url": "https://github.com/commaai/openpilot",
    "title": "openpilot",
    "content_html": "<p>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/aquasecurity/trivy",
    "title": "trivy",
    "content_html": "<p>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-8",
    "url": "https://github.com/Zaneris/passenger",
    "title": "passenger",
    "content_html": "<p>A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-9",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "title": "Decepticon",
    "content_html": "<p>Autonomous Hacking Agent for Red Team</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   },
   {
    "id": "github-10",
    "url": "https://github.com/obra/superpowers",
    "title": "superpowers",
    "content_html": "<p>An agentic skills framework & software development methodology that works.</p>",
-   "date_published": "Thu, 17 Dec 2026 21:02:58 GMT"
+   "date_published": "Fri, 18 Dec 2026 00:22:26 GMT"
   }
  ]
 }
