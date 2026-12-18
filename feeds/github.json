@@ -2,98 +2,98 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-18 17:49:46）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-18 21:47:51）",
  "items": [
   {
    "id": "github-0",
    "url": "https://github.com/mattpocock/skills",
    "title": "skills",
    "content_html": "<p>Skills for Real Engineers. Straight from my .agents directory.</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-1",
    "url": "https://github.com/Leonxlnx/cinetic",
    "title": "cinetic",
    "content_html": "<p>Cinematic launch films and motion design from code, directed by your coding agent.</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-2",
    "url": "https://github.com/openai/plugins",
    "title": "plugins",
    "content_html": "<p>OpenAI Plugins</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-3",
    "url": "https://github.com/php/php-src",
    "title": "php-src",
    "content_html": "<p>The PHP Interpreter</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-4",
    "url": "https://github.com/google-gemini/gemini-skills",
    "title": "gemini-skills",
    "content_html": "<p>Skills for the Gemini API, SDK and model/agent interactions</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-5",
    "url": "https://github.com/commaai/openpilot",
    "title": "openpilot",
    "content_html": "<p>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-6",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "title": "claude-code-best-practice",
    "content_html": "<p>from vibe coding to agentic engineering - practice makes claude perfect</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/obra/superpowers",
    "title": "superpowers",
    "content_html": "<p>An agentic skills framework & software development methodology that works.</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-8",
    "url": "https://github.com/unitycatalog/unitycatalog",
    "title": "unitycatalog",
    "content_html": "<p>Open, Multi-modal Catalog for Data & AI</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-9",
    "url": "https://github.com/fastrepl/anarlog",
    "title": "anarlog",
    "content_html": "<p>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-10",
    "url": "https://github.com/aquasecurity/trivy",
    "title": "trivy",
    "content_html": "<p>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-11",
    "url": "https://github.com/vllm-project/vllm-ascend",
    "title": "vllm-ascend",
    "content_html": "<p>Community maintained hardware plugin for vLLM on Huawei Ascend</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   },
   {
    "id": "github-12",
    "url": "https://github.com/NVIDIA/physicsnemo",
    "title": "physicsnemo",
    "content_html": "<p>PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</p>",
-   "date_published": "Fri, 18 Dec 2026 17:49:46 GMT"
+   "date_published": "Fri, 18 Dec 2026 21:47:51 GMT"
   }
  ]
 }
