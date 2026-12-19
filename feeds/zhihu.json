@@ -2,217 +2,217 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "知乎",
  "home_page_url": "https://www.zhihu.com/hot",
- "description": "知乎热榜（via DailyHotApi · 生成于 2026-12-19 16:51:24）",
+ "description": "知乎热榜（via DailyHotApi · 生成于 2026-12-19 20:09:50）",
  "items": [
   {
-   "id": "zhihu-2117004512871446500",
-   "url": "https://www.zhihu.com/question/2117004512871446450",
-   "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
-   "content_html": "<p>西安警方通报“网民发布向甘肃灾区捐款100万元截图，实际仅捐0.1元”：宋某某已被依法予以行政拘留</p><img src=\"https://picx.zhimg.com/80/v2-7b4c191ef1bc9cb44b0e4e12b02b4f5b_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2115244752308270600",
-   "url": "https://www.zhihu.com/question/2115244752308270598",
-   "title": "如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？",
-   "content_html": "<p>12月10日，一名在江苏“赵一鸣零食”门店打工的网友发帖吐槽，称店内临期商品如果卖不完，老板便要求员工自己掏腰包买下。 据发帖员工透露，其每月工资仅三千多元且不包吃住，每天在店内超额工作却还要拿自己的工资买店里卖不出去的临期商品，导致一个月下来根本存不到钱，甚至吃饭都得向朋友借钱。 评论区引发众多网友共鸣与吐槽：“付费上班具象化了”、“别说零食店了，我在药店上班，临期药品也要我们店员承担，而且工资也很低”。</p><img src=\"https://picx.zhimg.com/v2-1be8af4376664d4fa43f8fcf1e994d82.png\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "id": "zhihu-2117742550350160100",
+   "url": "https://www.zhihu.com/question/2117742550350160135",
+   "title": "如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？",
+   "content_html": "<p>当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 此前，12月15日，特朗普曾表示，美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。特朗普：美国不生产芯片，芯片是中国生产的，准确地说是中国台湾，讨论不把芯片卖给生产芯片的地方“相当荒唐”</p>",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2007777533496677000",
    "url": "https://www.zhihu.com/question/2007777533496677142",
    "title": "“004型航母”会成为全球史上最大战舰吗？",
    "content_html": "<p>大陆所有武器技术超越美国，就这一两年的事？ 台军前舰长黄征辉曾断言，大陆第四艘航母“004型航母”将成为全球史上最大战舰，超过美军福特号航母的10万吨，且大概率将采用核动力系统。 美军可能只剩2款武器有优势，分别是核动力潜艇与战略轰炸机，但如果解放军新型096型核潜艇与轰-20战略轰炸机都问世，就代表大陆所有武器技术都已超越美国。</p><img src=\"https://picx.zhimg.com/80/v2-8d0bceab7dc010251dafb77e011727c7_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2117004512871446500",
+   "url": "https://www.zhihu.com/question/2117004512871446450",
+   "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
+   "content_html": "<p>西安警方通报“网民发布向甘肃灾区捐款100万元截图，实际仅捐0.1元”：宋某某已被依法予以行政拘留</p><img src=\"https://picx.zhimg.com/80/v2-7b4c191ef1bc9cb44b0e4e12b02b4f5b_1440w.webp?source=1def8aca\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2117543860473685000",
    "url": "https://www.zhihu.com/question/2117543860473684943",
    "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
    "content_html": "<p>12 月 18 日，DeepSeek 产品团队成员 Tianyi Cui 回应了一个有意思的问题，明明 DeepSeek 已经推出了自己的 DeepSeek Harness（DSH），为什么最新发布的 V4.1 Flash 1214 却使用竞争对手 Anthropic 的 Claude Code 进行编程能力测试？ 他表示，两者跑分没有本质区别，选择 Claude Code 是为了展示模型在不同 Agent 框架下的泛化能力，并强调：DeepSeek 模型会不断提升泛化性，始终支持所有的主流 Agent Harness，做可良好支持所有 AI 应用的通用模型，绝对不会像某些模型一样只适配自家的 Harness 产品。 更有意思的是，DeepSeek 此前的技术报告披露，他们甚至使用了多个版本的 Claude Code、OpenCode 和 Pi 等框架进行强化学习训练。 不过，根据 Artificial Analysis 最新测试，同样是 V4.1 Flash 1214，在 Terminal-Bench 4.1 上，DeepSeek 官方使用 Claude Code 测得 61.1 分，而 AA 使用 DSH 测得 54 分，两者相差 7.1 分，具体测试条件存在差异。 如何看待 DeepSeek 的这一表态？他口中的「某些模型」可能指的是谁？如今 AI 编程能力的提升，究竟有多少来自模型本身，又有多少来自背后的 Agent 框架？</p><img src=\"https://pica.zhimg.com/80/v2-f9d5eb80ad62103fd35e0521204c5b4a_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2116853954965522400",
    "url": "https://www.zhihu.com/question/2116853954965522362",
    "title": "正常城市通勤，一个月400-500的油费，有必要换电车吗？",
    "content_html": "<p>我现在开油车每日市区内通勤十几二十公里左右，每月油费400-500元。 家里还有一辆备用的15年的逸动，大概能卖个五六千左右，我想把它卖了，换一个二手的小五菱迷你，看懂车帝便宜的价格大概1.5万左右，每日城市通勤十几二十公里，不出远门完全够用。 这样每月能省下400的油费，出远门就开我现在的油车，通勤开小电车，值得换吗？ 要换的话，一万的车钱差价，保险小五菱可能还贵个三五百吧，得两三年的油费才能补平车子的差价。</p><img src=\"https://pic1.zhimg.com/80/v2-22d805103fc52b51d8fd6d0fa001c6cb_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2116993718838416400",
-   "url": "https://www.zhihu.com/question/2116993718838416263",
-   "title": "英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？",
-   "content_html": "<p>伦敦——英国首相安迪·伯纳姆宣布，他希望废除上议院，即议会的非民选上议院，这是几个世纪以来英国民主的最大动荡之一。英国首相提议废除贵族院，王室发表罕见声明</p><img src=\"https://pic1.zhimg.com/80/v2-2920a0e697f92ee81e30d7c3bac4dab6_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2116522469888747300",
-   "url": "https://www.zhihu.com/question/2116522469888747220",
-   "title": "如何评价《复仇者联盟 5》中刘思慕饰演的尚气？",
-   "content_html": "<img src=\"https://pica.zhimg.com/80/v2-45dcf606b9fa91fa8f59bfe3a209343e_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2095250067158464000",
    "url": "https://www.zhihu.com/question/2095250067158463978",
    "title": "给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？",
    "content_html": "<p>为传送性质，在原有基础上增加，不需要随身携带，全军选项统一 矿泉水瓶，红牛罐，泡面桶可以作为副产品可保留重复使用 泡面就是最常规的红烧牛肉面级的泡面</p><img src=\"https://pica.zhimg.com/80/v2-583b847074099b392f65cfb0c84c8d18_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-732583940",
-   "url": "https://www.zhihu.com/question/732583940",
-   "title": "如何评价《潜伏》里的戴笠？",
-   "content_html": "<p>[图片]</p><img src=\"https://pic2.zhimg.com/50/v2-509dcc3a282e725df8661e4902fa3c4b_b.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2116960411773882600",
-   "url": "https://www.zhihu.com/question/2116960411773882659",
-   "title": "小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？",
-   "content_html": "<p>“我重生了，重生在了我十八岁那年…”这不是网络小说的开头，而是眼下一些小学生作文的第一句。 当短剧以8.51亿用户、日均观看超2小时的规模席卷成人世界，它正沿着更隐蔽的路径渗入未成年人：有10岁学生趁监管空档通宵追更到凌晨五点，有4岁女童在AI短剧里被露骨台词冲击，如今还有印着“重生”“霸总”的纸质短剧“钻进”了小学生的书包。 凌晨五点，电脑才关。熬了一夜的，是个10岁的四年级小姑娘。那晚家里没人管，她顺着平台榜单一路往下刷，“逆袭少奶奶”这类爽文短剧，一部接一部。 小梁向记者讲述了妹妹的经历。妹妹从三年级开始接触短剧，家里对电子产品一直有管控，只在周末、节假日，或作业完成不错时才限量允许使用。平时她看短剧的频次并不高，可一次监管空档，就把这类短剧对未成年人的诱惑力暴露了出来。 “我是偶然发现妹妹偷偷看短剧的。那天晚上十二点，我催她睡觉，第二天查电脑使用记录才看到，屏幕一直开到清晨五点，她整整看了一整晚，当时我特别震惊。”小梁说。 广东一位家长向记者回忆，孩子在一旁刷视频时，他突然听到一句台词：“摸摸我的腹肌，你要不要男人。”核实后发现，这段内容来自一部AI短剧。这位家长说，平日里大多由老人帮忙照看孩子，哄孩子时常会把手机交给她，管控相对宽松。孩子常在抖音刷视频，平时多看动画片、益智内容，但算法偶尔也会推送短剧。到了周末，孩子有时一口气能刷两三个小时。家里也曾试过卸载软件、没收手机，但收效不大。小学生把“我重生了”写进作文，短剧正沿着更隐蔽的路径渗入未成年人</p><img src=\"https://pic1.zhimg.com/80/v2-27793d9a18aa5c0a4a2b0b8c78dd12ec_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2116295283046999600",
    "url": "https://www.zhihu.com/question/2116295283046999441",
    "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
    "content_html": "<p>[视频]</p><img src=\"https://pic1.zhimg.com/80/v2-10fe4cf979e42717fd7a4a8ea99e9bfa_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2117572483922633500",
-   "url": "https://www.zhihu.com/question/2117572483922633444",
-   "title": "如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？",
-   "content_html": "<p>诺贝尔得主大卫·贝克（David Baker），开始用AI智能体自查实验室论文了。 112月17日，贝克在其担任所长的华盛顿大学医学院蛋白质设计研究所官网披露：目前已分析实验室近年来发表的200多篇论文，发现4篇论文报告的结果可能存在问题[1]。 贝克用AI智能体自查实验室论文，缘起于Blacklight Science的AI筛查论文行动。12月10日，这家科研诚信调查公司公布了一份涉及500篇学术论文的名单。这些论文中，部分本应来自实际测量的实验数据，可以通过计算机随机数生成器复现[2]。 Blacklight Science，是一家只有一个人的公司。借助AI工具，其创始人德里克·考夫曼（Derik Kauffman）已对超过100万篇生物医学论文的源数据进行了筛查。 贝克作为共同通讯作者发表于《自然》（Nature）的一篇论文赫然在列。在AI及AI for science领域，贝克非常知名。他因“计算蛋白质设计”获2024年诺贝尔化学奖，分享该奖项的还有在谷歌DeepMind主导AlphaFold开发的戴密斯·哈萨比斯（Demis Hassabis）和约翰·江珀（John Jumper，2026年6月加入Anthropic）。贝克的弟子中已有100多人成为独立课题组负责人（PI），他还共同创立了20多家公司。 12月12日，贝克发布声明致歉：“我十分关切我们一篇论文中发现的数据异常，涉及电镜颗粒粒径分布以及共聚焦成像荧光强度数据。我们正对相关问题开展全面核查，将在评估结束后提交详细报告，说明这些错误的成因。”“数据质量与准确性是科研工作的核心，至关重要。我向该论文的读者以及期刊致歉，并感谢Blacklight识别出这些问题。” 14日，贝克更新自查进展：针对那篇论文中的图2D，已找出67张电子显微镜图像，对不同设计的纳米颗粒进行了人工重新测量，标注后的图像上传至网站供其他研究者独立检查和重新分析。调查完成后，将提供完整报告，包括随机数生成器NumPy生成的数值如何进入论文的解释。针对荧光强度数据问题，其合作者的实验室也正在开展另一项独立调查。 针对受质疑《Nature》论文的图2D，贝克实验室重新测定的纳米颗粒数据。来源：华盛顿大学医学院蛋白质设计研究所 17日，贝克进一步披露，受Blacklight及其他团队利用AI方法分析科学文献的研究启发，开始用AI智能体自查实验室论文。 贝克实验室自查已发现可能存在问题的4篇论文中（参见下方列表），一篇正是Blacklight识别出的那篇2026年5月发表的《Nature》论文，共同通讯作者兼第一作者是王顺智（Shunzhi Wang）；另外三篇是2024年和2025年发表的论文，共同通讯作者兼第一作者是Jason (Zhaoxing) Zhang。 Wang et al. Nature, 2026. De novo design of quasisymmetric two-component protein cages. (As previously noted, and refound in our analysis) Zhang et al. Cell Chemical Biology, 2025. De novo designed Hsp70 activator dissolves intracellular condensates. Zhang et al. Nature Chemical Biology, 2025. Single-cell sensor analyses reveal signaling programs enabling Ras-G12C drug resistance. Zhang et al. Nature Biotechnology, 2024. Computationally designed sensors detect endogenous Ras activity and signaling effectors at subcellular resolution. 王顺智2013年从北卡罗来纳大学教堂山分校本科毕业，2018年在西北大学获化学博士，2019年12月到了西雅图的华盛顿大学，在贝克指导之下做博士后研究。从2025年秋季起，他在纽约大学朗格尼医学中心系统遗传学研究所任助理教授。 Jason ZHANG 2014年从伯克利加州大学本科毕业，2020年在圣地亚哥加州大学获博士学位，后在西雅图的华盛顿大学贝克实验室做博士后。他目前在洛杉矶加州大学任助理教授。 “我们正在详细审查这些问题，了解更多之后，将公布结果。”贝克表示，“基于AI智能体的方法，使我们能够识别此前未被发现的潜在问题，从而纠正科学记录。作为通讯作者，我对这些不准确之处承担全部责任。对于已发现的问题，我深感遗憾，并承诺逐一彻底分析，并采取适当行动。” 参考文献： [1]\tBaker, D. (2026, December 12-17). Statement on Blacklight findings. Institute for Protein Design, University of Washington. [2]\tBlacklight Science. (2026, December 10). Hundreds of papers report randomly generated numbers as data. 引用来源：</p><img src=\"https://picx.zhimg.com/80/v2-2f1714fd9cf0ad70b951dd5f2bc04b38_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2117742550350160100",
-   "url": "https://www.zhihu.com/question/2117742550350160135",
-   "title": "如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？",
-   "content_html": "<p>当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 此前，12月15日，特朗普曾表示，美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。特朗普：美国不生产芯片，芯片是中国生产的，准确地说是中国台湾，讨论不把芯片卖给生产芯片的地方“相当荒唐”</p>",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2117704458897584600",
-   "url": "https://www.zhihu.com/question/2117704458897584565",
-   "title": "胖东来称卡蓓诺洗发水品牌和质量没有问题，是因价格及品牌营销模式问题下架，是这样吗？后续将如何处理？",
-   "content_html": "<p>12月19日，胖东来官方旗舰店账号再次发布关于“卡蓓诺洗发水”的说明。其中提到，卡蓓诺是日本专业企业研发、生产，中国企业运营、销售。前期调查结果是产品品牌和产品质量没有问题。目前该商品为什么下架，主要是我们评估价格存在问题，最重要的是品牌方经营及营销模式的问题。所以仍在调查价格是否存在问题的合理性。对于此次“没有形成最终的处理标准”，胖东来回应称：主要是我们要进行严谨的关于价格方面的行业调查、法律咨询，避免因盲目处理而给品牌方和行业造成伤害和避免给胖东来造成法律风险。待胖东来把问题严谨地了解清楚后，根据真实情况，再作出处理方案。</p><img src=\"https://pic4.zhimg.com/50/v2-91cbae66ca320eb35a1a24b42e7a99d1_b.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2117419187467559400",
-   "url": "https://www.zhihu.com/question/2117419187467559323",
-   "title": "如何评价 Anthropic 公司发布的编程语言 Rattle？",
-   "content_html": "<p>如题 项目地址http://github.com/anthropics/rattle</p><img src=\"https://picx.zhimg.com/80/v2-f4f9ebf6c56c5cb811351d60c82b0dd0_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2117276225890807800",
-   "url": "https://www.zhihu.com/question/2117276225890807907",
-   "title": "网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？",
-   "content_html": "<p>这两天，上海交大的创业者“本质哥”搅动了小半个创投圈。 他全网召见张一鸣、梁文锋、雷军、沈南鹏、马云、吴泳铭，还要让周受资来打工，负责1000亿的盘子。 米哈游创始人刘伟透露，这小孩是今年四月份去交大人工智能学院分享的时候，加的微信，当时还挺正常的。发过简历，是个很努力的小孩。然后11月份给刘伟发消息，就不正常了。 很多网友分析，本质哥可能是双相情感障碍的躁狂期发作。 双相情感障碍（俗称“躁郁症”）是一种以躁狂/轻躁狂发作与抑郁发作为核心特征、情绪在“高峰”和“低谷”间剧烈波动的慢性精神疾病。 今天有博主透露，昨天本质哥的辅导员进京出击，连夜把他送回了交大本部，今天已送到正规医院进行治疗。消息称“本质哥”已住院治疗</p><img src=\"https://picx.zhimg.com/80/v2-5483d5694a88be8adfa05da92dafaac1_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2116642261735950000",
-   "url": "https://www.zhihu.com/question/2116642261735949983",
-   "title": "为什么王力宏这种六边形战士都会在婚恋上翻车？",
-   "content_html": "<p>这种六边形战士不应该可遇不可求，应该被更好的珍惜握住才对吧，为啥也会在男女关系婚恋上吃瘪？</p><img src=\"https://picx.zhimg.com/v2-389ab6f4d836fac56b1adc84e6368234_1440w.webp?source=7e7ef6e2&needBackground=1\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2115052613112813600",
-   "url": "https://www.zhihu.com/question/2115052613112813529",
-   "title": "为什么聊天时「反复追问细节」会让人不舒服？",
-   "content_html": "<img src=\"https://picx.zhimg.com/80/v2-a16ca76752ea882cb90a1c8e1ef5a133_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2117654940298638600",
    "url": "https://www.zhihu.com/question/2117654940298638639",
    "title": "日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？",
    "content_html": "<p>参考消息援引新加坡《联合早报》网站12月19日援引日本共同社报道，日本关西经济界代表团明起访问北京。 据报道，日本关西经济联合会（关经联）、大阪商工会议所（大商）等关西经济界将派遣代表团，于12月20日至22日访问北京。 报道称，在中日关系冷却的背景下，日本经济界正试图在政治之外寻找展开对话的突破口。 报道说，访华团规模约80人，由关经联会长松本正义（住友电工董事长）和大商主席鸟井信吾（三得利控股副董事长）共同担任团长。关西经济同友会以及京都、神户的商工会议所高层也计划参加。 松本正义15日受访时说：“中国有很多日本企业的工厂，双方是无法切割的关系。想要表达的是希望让经济界仍能像以往一样开展活动。” 据报道，日本关西经济界在历史上与中国联系深厚。自1971年中日邦交正常化之前起，已累计8次派遣访华团。 报道称，日本首相高市早苗去年11月发表“台湾有事”相关言论后，中日关系跌入低谷。“日本代表团明起访华”</p>",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
-   "id": "zhihu-2046140028510852900",
-   "url": "https://www.zhihu.com/question/2046140028510852985",
-   "title": "为什么寄生生物普遍都很丑？",
-   "content_html": "<img src=\"https://picx.zhimg.com/80/v2-87bc3e3155b272f4d933b1921c8345b9_1440w.webp?source=1def8aca\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "id": "zhihu-2117704458897584600",
+   "url": "https://www.zhihu.com/question/2117704458897584565",
+   "title": "胖东来称卡蓓诺洗发水品牌和质量没有问题，是因价格及品牌营销模式问题下架，是这样吗？后续将如何处理？",
+   "content_html": "<p>12月19日，胖东来官方旗舰店账号再次发布关于“卡蓓诺洗发水”的说明。其中提到，卡蓓诺是日本专业企业研发、生产，中国企业运营、销售。前期调查结果是产品品牌和产品质量没有问题。目前该商品为什么下架，主要是我们评估价格存在问题，最重要的是品牌方经营及营销模式的问题。所以仍在调查价格是否存在问题的合理性。对于此次“没有形成最终的处理标准”，胖东来回应称：主要是我们要进行严谨的关于价格方面的行业调查、法律咨询，避免因盲目处理而给品牌方和行业造成伤害和避免给胖东来造成法律风险。待胖东来把问题严谨地了解清楚后，根据真实情况，再作出处理方案。</p><img src=\"https://pic4.zhimg.com/50/v2-91cbae66ca320eb35a1a24b42e7a99d1_b.jpg\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2116960411773882600",
+   "url": "https://www.zhihu.com/question/2116960411773882659",
+   "title": "小学生把「我重生了」写进作文，怎样看待这一现象？短剧对未成年人的生活可能有怎样的影响？",
+   "content_html": "<p>“我重生了，重生在了我十八岁那年…”这不是网络小说的开头，而是眼下一些小学生作文的第一句。 当短剧以8.51亿用户、日均观看超2小时的规模席卷成人世界，它正沿着更隐蔽的路径渗入未成年人：有10岁学生趁监管空档通宵追更到凌晨五点，有4岁女童在AI短剧里被露骨台词冲击，如今还有印着“重生”“霸总”的纸质短剧“钻进”了小学生的书包。 凌晨五点，电脑才关。熬了一夜的，是个10岁的四年级小姑娘。那晚家里没人管，她顺着平台榜单一路往下刷，“逆袭少奶奶”这类爽文短剧，一部接一部。 小梁向记者讲述了妹妹的经历。妹妹从三年级开始接触短剧，家里对电子产品一直有管控，只在周末、节假日，或作业完成不错时才限量允许使用。平时她看短剧的频次并不高，可一次监管空档，就把这类短剧对未成年人的诱惑力暴露了出来。 “我是偶然发现妹妹偷偷看短剧的。那天晚上十二点，我催她睡觉，第二天查电脑使用记录才看到，屏幕一直开到清晨五点，她整整看了一整晚，当时我特别震惊。”小梁说。 广东一位家长向记者回忆，孩子在一旁刷视频时，他突然听到一句台词：“摸摸我的腹肌，你要不要男人。”核实后发现，这段内容来自一部AI短剧。这位家长说，平日里大多由老人帮忙照看孩子，哄孩子时常会把手机交给她，管控相对宽松。孩子常在抖音刷视频，平时多看动画片、益智内容，但算法偶尔也会推送短剧。到了周末，孩子有时一口气能刷两三个小时。家里也曾试过卸载软件、没收手机，但收效不大。小学生把“我重生了”写进作文，短剧正沿着更隐蔽的路径渗入未成年人</p><img src=\"https://pic1.zhimg.com/80/v2-27793d9a18aa5c0a4a2b0b8c78dd12ec_1440w.webp?source=1def8aca\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2116522469888747300",
+   "url": "https://www.zhihu.com/question/2116522469888747220",
+   "title": "如何评价《复仇者联盟 5》中刘思慕饰演的尚气？",
+   "content_html": "<img src=\"https://pica.zhimg.com/80/v2-45dcf606b9fa91fa8f59bfe3a209343e_1440w.webp?source=1def8aca\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2116993718838416400",
+   "url": "https://www.zhihu.com/question/2116993718838416263",
+   "title": "英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？",
+   "content_html": "<p>伦敦——英国首相安迪·伯纳姆宣布，他希望废除上议院，即议会的非民选上议院，这是几个世纪以来英国民主的最大动荡之一。英国首相提议废除贵族院，王室发表罕见声明</p><img src=\"https://pic1.zhimg.com/80/v2-2920a0e697f92ee81e30d7c3bac4dab6_1440w.webp?source=1def8aca\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2117572483922633500",
+   "url": "https://www.zhihu.com/question/2117572483922633444",
+   "title": "如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？",
+   "content_html": "<p>诺贝尔得主大卫·贝克（David Baker），开始用AI智能体自查实验室论文了。 112月17日，贝克在其担任所长的华盛顿大学医学院蛋白质设计研究所官网披露：目前已分析实验室近年来发表的200多篇论文，发现4篇论文报告的结果可能存在问题[1]。 贝克用AI智能体自查实验室论文，缘起于Blacklight Science的AI筛查论文行动。12月10日，这家科研诚信调查公司公布了一份涉及500篇学术论文的名单。这些论文中，部分本应来自实际测量的实验数据，可以通过计算机随机数生成器复现[2]。 Blacklight Science，是一家只有一个人的公司。借助AI工具，其创始人德里克·考夫曼（Derik Kauffman）已对超过100万篇生物医学论文的源数据进行了筛查。 贝克作为共同通讯作者发表于《自然》（Nature）的一篇论文赫然在列。在AI及AI for science领域，贝克非常知名。他因“计算蛋白质设计”获2024年诺贝尔化学奖，分享该奖项的还有在谷歌DeepMind主导AlphaFold开发的戴密斯·哈萨比斯（Demis Hassabis）和约翰·江珀（John Jumper，2026年6月加入Anthropic）。贝克的弟子中已有100多人成为独立课题组负责人（PI），他还共同创立了20多家公司。 12月12日，贝克发布声明致歉：“我十分关切我们一篇论文中发现的数据异常，涉及电镜颗粒粒径分布以及共聚焦成像荧光强度数据。我们正对相关问题开展全面核查，将在评估结束后提交详细报告，说明这些错误的成因。”“数据质量与准确性是科研工作的核心，至关重要。我向该论文的读者以及期刊致歉，并感谢Blacklight识别出这些问题。” 14日，贝克更新自查进展：针对那篇论文中的图2D，已找出67张电子显微镜图像，对不同设计的纳米颗粒进行了人工重新测量，标注后的图像上传至网站供其他研究者独立检查和重新分析。调查完成后，将提供完整报告，包括随机数生成器NumPy生成的数值如何进入论文的解释。针对荧光强度数据问题，其合作者的实验室也正在开展另一项独立调查。 针对受质疑《Nature》论文的图2D，贝克实验室重新测定的纳米颗粒数据。来源：华盛顿大学医学院蛋白质设计研究所 17日，贝克进一步披露，受Blacklight及其他团队利用AI方法分析科学文献的研究启发，开始用AI智能体自查实验室论文。 贝克实验室自查已发现可能存在问题的4篇论文中（参见下方列表），一篇正是Blacklight识别出的那篇2026年5月发表的《Nature》论文，共同通讯作者兼第一作者是王顺智（Shunzhi Wang）；另外三篇是2024年和2025年发表的论文，共同通讯作者兼第一作者是Jason (Zhaoxing) Zhang。 Wang et al. Nature, 2026. De novo design of quasisymmetric two-component protein cages. (As previously noted, and refound in our analysis) Zhang et al. Cell Chemical Biology, 2025. De novo designed Hsp70 activator dissolves intracellular condensates. Zhang et al. Nature Chemical Biology, 2025. Single-cell sensor analyses reveal signaling programs enabling Ras-G12C drug resistance. Zhang et al. Nature Biotechnology, 2024. Computationally designed sensors detect endogenous Ras activity and signaling effectors at subcellular resolution. 王顺智2013年从北卡罗来纳大学教堂山分校本科毕业，2018年在西北大学获化学博士，2019年12月到了西雅图的华盛顿大学，在贝克指导之下做博士后研究。从2025年秋季起，他在纽约大学朗格尼医学中心系统遗传学研究所任助理教授。 Jason ZHANG 2014年从伯克利加州大学本科毕业，2020年在圣地亚哥加州大学获博士学位，后在西雅图的华盛顿大学贝克实验室做博士后。他目前在洛杉矶加州大学任助理教授。 “我们正在详细审查这些问题，了解更多之后，将公布结果。”贝克表示，“基于AI智能体的方法，使我们能够识别此前未被发现的潜在问题，从而纠正科学记录。作为通讯作者，我对这些不准确之处承担全部责任。对于已发现的问题，我深感遗憾，并承诺逐一彻底分析，并采取适当行动。” 参考文献： [1]\tBaker, D. (2026, December 12-17). Statement on Blacklight findings. Institute for Protein Design, University of Washington. [2]\tBlacklight Science. (2026, December 10). Hundreds of papers report randomly generated numbers as data. 引用来源：</p><img src=\"https://picx.zhimg.com/80/v2-2f1714fd9cf0ad70b951dd5f2bc04b38_1440w.webp?source=1def8aca\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2117571799584133400",
    "url": "https://www.zhihu.com/question/2117571799584133320",
    "title": "怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？",
    "content_html": "<p>12 月 18 日，OpenAI 公布了一项非常有意思的实验，利用自家的 AI 模型，在美国 AI 芯片创业公司 Etched 的新硬件上，对中国的 Kimi 和 DeepSeek 进行底层推理优化。 最有意思的地方在于，这套芯片架构和编程环境从未出现在参与实验的 AI 模型训练数据中。 https://openai.com/index/faster-inference-with-etched/ 通过阅读硬件文档和实际测试反馈，AI 最终实现了以下成果。仅用 28 小时，从零编写 Kimi K3 的核心注意力算子，达到理论性能上限的 97%。在专业工程师和 AI 已经联合优化过的基础上，用 30 小时将 Kimi K3 的单芯片输入处理吞吐量再提高 14.21%。将 DeepSeek V3.1 的单并发生成速度提升 27%，256 并发下提升 116%。 过去，新芯片厂商挑战英伟达的一大难题，就是需要大量底层工程师，花费数年时间追赶 CUDA 的软件生态。 但是如果未来 AI 可以阅读陌生芯片的技术文档，自动编写底层算子、测试性能、寻找瓶颈，并且全天候持续优化呢？</p>",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
-   "id": "zhihu-2113663642373837300",
-   "url": "https://www.zhihu.com/question/2113663642373837377",
-   "title": "为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？",
-   "content_html": "<img src=\"https://picx.zhimg.com/v2-158dabfbdcbfe5a0806e3d4f2ff2971e.png\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "id": "zhihu-2115244752308270600",
+   "url": "https://www.zhihu.com/question/2115244752308270598",
+   "title": "如何评价网友爆料“赵一鸣零食”责成门店员工自掏腰包买下店内未售完的临期商品？",
+   "content_html": "<p>12月10日，一名在江苏“赵一鸣零食”门店打工的网友发帖吐槽，称店内临期商品如果卖不完，老板便要求员工自己掏腰包买下。 据发帖员工透露，其每月工资仅三千多元且不包吃住，每天在店内超额工作却还要拿自己的工资买店里卖不出去的临期商品，导致一个月下来根本存不到钱，甚至吃饭都得向朋友借钱。 评论区引发众多网友共鸣与吐槽：“付费上班具象化了”、“别说零食店了，我在药店上班，临期药品也要我们店员承担，而且工资也很低”。</p><img src=\"https://picx.zhimg.com/v2-1be8af4376664d4fa43f8fcf1e994d82.png\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2117276225890807800",
+   "url": "https://www.zhihu.com/question/2117276225890807907",
+   "title": "网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？",
+   "content_html": "<p>这两天，上海交大的创业者“本质哥”搅动了小半个创投圈。 他全网召见张一鸣、梁文锋、雷军、沈南鹏、马云、吴泳铭，还要让周受资来打工，负责1000亿的盘子。 米哈游创始人刘伟透露，这小孩是今年四月份去交大人工智能学院分享的时候，加的微信，当时还挺正常的。发过简历，是个很努力的小孩。然后11月份给刘伟发消息，就不正常了。 很多网友分析，本质哥可能是双相情感障碍的躁狂期发作。 双相情感障碍（俗称“躁郁症”）是一种以躁狂/轻躁狂发作与抑郁发作为核心特征、情绪在“高峰”和“低谷”间剧烈波动的慢性精神疾病。 今天有博主透露，昨天本质哥的辅导员进京出击，连夜把他送回了交大本部，今天已送到正规医院进行治疗。消息称“本质哥”已住院治疗</p><img src=\"https://picx.zhimg.com/80/v2-5483d5694a88be8adfa05da92dafaac1_1440w.webp?source=1def8aca\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2116642261735950000",
+   "url": "https://www.zhihu.com/question/2116642261735949983",
+   "title": "为什么王力宏这种六边形战士都会在婚恋上翻车？",
+   "content_html": "<p>这种六边形战士不应该可遇不可求，应该被更好的珍惜握住才对吧，为啥也会在男女关系婚恋上吃瘪？</p><img src=\"https://picx.zhimg.com/v2-389ab6f4d836fac56b1adc84e6368234_1440w.webp?source=7e7ef6e2&needBackground=1\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2117644265862067500",
+   "url": "https://www.zhihu.com/question/2117644265862067478",
+   "title": "郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？",
+   "content_html": "<p>一条恶意差评只要3元，但当成百上千条差评被有组织地砸向同一家店，4个月就足以让一家投入60万元的店铺关门。商家反馈，大规模的恶意差评会对店铺带来毁灭性影响。 图片来源：视觉中国（图文无关） 近期，外卖恶意差评黑灰产受到关注。恶意差评正以极低成本、极高杀伤力精准打击商家。另一方面，执法部门和外卖平台正在加强对差评黑灰产的打击和治理。 今年6月，郑州烧烤店主宋先生开设了外卖为主的烧烤店。他对第一财经记者表示，当时夏季正值烧烤旺季，店铺开业第二周即达到日均200单、日营业额超1万元。 但这一情况并未持续。从开业第三周起，上述店铺开始收到大量恶意差评。宋先生表示，这类恶意差评的特征为电话空号、餐品送达后无人领取却直接给出差评，且评论内容缺乏真实情绪，不像正常顾客反馈。 另一方面，宋先生表示，此类差评主要针对“食品安全”维度，该维度在平台的评分体系中占比20%，属于最重要的维度之一，“一条严重的食安差评即可将新店整体评分拉低至4.3分，两三条就能导致店铺评分崩盘。” 在店铺开展经营约半个月至闭店前的两三个月内，店铺累计收到近1000条此类有预谋的差评，日均5条，店铺评分从4.8分跌至4.3分。宋先生通过连锁品牌渠道向平台反馈后，平台人工删除了部分恶意差评导致的食安扣分记录。尽管评分恢复，但订单量并未回升。宋先生表示，原因主要在于用户看到店铺的历史差评会产生负面固有印象因此流失。店铺8月中旬起订单量急剧下降直至几乎为零，宋先生最终在2026年9月选择关店。 面对大规模恶意差评，宋先生选择报警。后续警方查实攻击来源为另一连锁烧烤品牌。该品牌在各类社交群中派单，接单者根据要求刷差评并且按单结算。 宋先生表示，烧烤外卖行业竞争激烈，部分品牌惯用恶意刷单手段打击对手。据他了解，洛阳、南京、佛山、长沙等地的同行也遭受同一品牌的类似攻击。同时，此类新型网络犯罪隐蔽性强，维权难度高于传统纠纷。目前，宋先生重新开了一家店，主做海鲜品类。 https://mp.weixin.qq.com/s?__biz=MjM5MzkwODc5MQ==&mid=2651296249&idx=3&sn=cc6f31feb3fe6394f92d338edb71cc11&chksm=bca7f41cea35f10760cc4504a7918edaa06d959814be33979522fd42c083258fdbbecce42cdb&3rd=MjM5NzM2NjUzNg==&scene=8#rd</p><img src=\"https://pic4.zhimg.com/50/v2-0db5b2c036fd4106fc8b332361d0e0c7_b.jpg\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2116524725417670000",
    "url": "https://www.zhihu.com/question/2116524725417669838",
    "title": "如何评价《复仇者联盟 5》中由佩德罗·帕斯卡饰演的神奇先生？",
    "content_html": "<img src=\"https://pic4.zhimg.com/50/v2-8833ccabaa539fe0adc8c90b449ff393_b.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2112614278733873200",
-   "url": "https://www.zhihu.com/question/2112614278733873265",
-   "title": "硬件已经预装好了，座椅加热、部分智驾功能还要付费订阅，这种模式合理吗？",
-   "content_html": "<img src=\"https://pic4.zhimg.com/80/v2-9ed9189ba88f28d546396e9caf0ea65d_1440w.webp\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2116090977890977500",
    "url": "https://www.zhihu.com/question/2116090977890977578",
    "title": "为什么现在很多90后，00后对领导缺乏敬畏之心？",
    "content_html": "<img src=\"https://picx.zhimg.com/v2-15c9885c2487fb2333d49b0005fa6ae6_qhd.jpg?source=57bbeac9\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
-   "id": "zhihu-2116835329806165000",
-   "url": "https://www.zhihu.com/question/2116835329806165048",
-   "title": "员工一年内迟到百余次，累计时长 2852 分，被辞退后向公司索赔被法院驳回，如何从法律角度解读？",
-   "content_html": "<p>2024年3月，李某入职A公司，担任后端及工程师，双方签订了为期三年的劳动合同。A公司《员工手册》规定：员工有以下情形的，视为旷工：在连续3个月内旷工累计达到2个工作日或连续12个月内旷工累计达到3个工作日的，属于严重违纪，可立即解除劳动关系，无任何经济赔偿。 李某在职期间，多次出现迟到、未经请假未出勤等行为，A公司向其出具了多份违纪通知书，李某均签字确认。 2025年4月，A公司向李某出具《解除劳动合同通知书》，其中载明：因李某在连续12个月内迟到一百余次，累计迟到时间达2852分钟（按公司7.5小时工时制，旷工达6.3个工作日），已属公司《员工手册》规定的违纪行为，严重违反公司规章制度，故予以辞退。 后李某提起仲裁，请求A公司支付违法解除劳动合同赔偿金。仲裁裁决未予以支持。李某不服仲裁裁决提起诉讼，诉请判决A公司支付违法解除劳动合同赔偿金。https://mp.weixin.qq.com/s/bQnCQMB0b1AmhztvW5X6Gw</p><img src=\"https://picx.zhimg.com/v2-db6369d37c3f92778e0947ada9fec768.png\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
-  },
-  {
-   "id": "zhihu-2117224982627592000",
-   "url": "https://www.zhihu.com/question/2117224982627591986",
-   "title": "复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
-   "content_html": "<p>12月17日，《复仇者联盟5》豆瓣评分降至5.9分。 此前被标注为“豆瓣2026最值得期待外语电影”第一名的《复仇者联盟5》，上映当晚开分6.3分，已经创下复联系列院线片新低。 与此同时，其票房预期更是迎来了“跳楼价”。不到2天时间，总预测票房从25亿一路下探至16亿，又降至13亿。据灯塔专业版，影片《复仇者联盟5》最新预测票房已降至12.29亿。 据记者查询发现，猫眼平台数据显示，《复联5》上映首日大盘退票人次达107.7万，大盘退票率达16%。（海报新闻，南风）</p><img src=\"https://picx.zhimg.com/v2-d8ea791b0f2da975cd9c3803179ddf61_xl.jpg?source=c885d018\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "id": "zhihu-2117326455273285400",
+   "url": "https://www.zhihu.com/question/2117326455273285495",
+   "title": "如何看待足协主席宋凯说「做足球，稳定很重要」，并点名成都蓉城「董事长三年换了仨，总经理换了俩」？",
+   "content_html": "<p>在参加《足球》报举办的体育产业论坛上，中国足协主席宋凯也聊到了上赛季中超联赛成都蓉城被大连英博逆转夺冠的事情。 宋凯表示：“你要是不稳定，是很难发展足球。这不大连英博夺冠了吗？夺冠了呢，我到成都参加熊猫杯，然后就跟四川体育局、成都体育局的同志聊，说这个大连英博夺冠了，完了这个成都蓉城没夺冠。什么原因？ 因为我老上成都去，上成都去吧，成都俱乐部呢，去了就加微信嘛，“我是成都蓉城总经理、董事长”，他们还来过足协汇报（工作）。就是加一加吧，我就说“这不又换人了？我都加好几个了！”你说这一问，成都蓉城这俱乐部董事长你说三年里换了几个？换了三个！总经理换了俩！” [流言板]宋凯：做足球稳定很重要，蓉城三年换了仨董事长和俩总经理-中国足球-虎扑社区</p>",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
    "id": "zhihu-2116897274458661400",
    "url": "https://www.zhihu.com/question/2116897274458661401",
    "title": "服务器 DDR5 内存现货价格较峰值下跌近四成，为啥装电脑买内存还是这么贵？现在继续当「等等党」吗？",
    "content_html": "<p>12 月 16 日，TrendForce 发布最新 DRAM 市场报告，指出消费需求降温、库存增加，厂商开始下调采购计划。与此同时，部分服务器 DDR5 内存模组现货均价较高点回落约 37.7%。 服务器内存、消费级内存以及终端零售价的变化并不同步。对普通消费者而言，更值得关注的是价格何时传导至实际装机成本。 服务器 DDR5 内存现货价格较峰值下跌近四成，但 PC 玩家仍在等待更便宜的内存</p><img src=\"https://picx.zhimg.com/50/v2-802e7cc427d71a8ae91171ca8b0b0d0b_b.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
-   "id": "zhihu-2117595565177450800",
-   "url": "https://www.zhihu.com/question/2117595565177450764",
-   "title": "当身边同龄人不断买贵的东西，你要如何抵抗这种来自周围的消费压力？",
-   "content_html": "<img src=\"https://pic4.zhimg.com/50/v2-be29760fda1fb3579a83d324ef1bfeef_b.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "id": "zhihu-2115858847084683300",
+   "url": "https://www.zhihu.com/question/2115858847084683281",
+   "title": "大学里有哪些习惯是看起来不起眼，坚持后却能带来复利的？",
+   "content_html": "<img src=\"https://pic3.zhimg.com/50/v2-84d4f9bda5d42f2a7a9a2cc8f30d31cc_b.jpg\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   },
   {
-   "id": "zhihu-2117572321686902300",
-   "url": "https://www.zhihu.com/question/2117572321686902275",
-   "title": "大家都是怎么度过自己的至暗时刻（灵魂暗夜）的？",
-   "content_html": "<p>“灵魂暗夜”（Dark Night of the Soul）是一个源自西方神秘主义传统的概念，描述的是人在精神成长过程中经历的一段深刻危机与蜕变期。它不只是“心情不好”，而是一场指向内在转变的深刻试炼。 它到底是什么？ 这个概念最早可追溯到16世纪西班牙神秘主义者十字架若望（John of the Cross）的著作。在他的描述中，“灵魂暗夜”是通往更深层灵性结合之前，必经的净化与枯竭阶段。早期的灵性热忱和“感觉良好”会消退，取而代之的是一种“彻底的空白与停滞”。 从心理学角度看，它被理解为一种 “成长的阵痛” ：旧的自我状态已耗尽，新的意识状态尚未形成，个体在“旧我”与“新我”之间经历一段混乱与痛苦的过渡期。这个过程可能持续数月，甚至数年。 ⚠️ 关键区分：它不是抑郁症 这是理解“灵魂暗夜”最重要的一点。虽然它可能伴随深度的悲伤、空虚和动力丧失，但它与临床抑郁症有本质区别： · 意义不同：抑郁是一种需要治疗的疾病；而“灵魂暗夜”在传统上被看作一个有意义的蜕变过程，旨在消解旧的执着、促成内在转变。 · 方向不同：抑郁的核心是痛苦本身；而“灵魂暗夜”的痛苦指向意义的失落与重建，个体往往仍在深层追寻方向与深度。 · 应对不同：将“灵魂暗夜”简单病理化，可能导致过早用药或心理治疗无法触及核心议题，错失其成长潜能。 它有什么特征？ “灵魂暗夜”通常伴随着一种深刻的内在“剥离感”： · 曾经带来意义感的人、事、物或信念，似乎突然失效了。 · 感到一种深层的迷失，旧的认同在“死去”，为新的东西腾出空间。 · 外在生活可能并无明显灾难，但内心经历着“被彻底倒空”的体验。 它的结果是不确定但指向成长的：穿越“暗夜”的人，往往会在价值观、自我认知或与世界的连接方式上，发生根本性的转变，走向一种更整合、更真实的状态。</p>",
-   "date_published": "Sat, 19 Dec 2026 16:51:24 GMT"
+   "id": "zhihu-2112614278733873200",
+   "url": "https://www.zhihu.com/question/2112614278733873265",
+   "title": "硬件已经预装好了，座椅加热、部分智驾功能还要付费订阅，这种模式合理吗？",
+   "content_html": "<img src=\"https://pic4.zhimg.com/80/v2-9ed9189ba88f28d546396e9caf0ea65d_1440w.webp\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2113663642373837300",
+   "url": "https://www.zhihu.com/question/2113663642373837377",
+   "title": "为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？",
+   "content_html": "<img src=\"https://picx.zhimg.com/v2-158dabfbdcbfe5a0806e3d4f2ff2971e.png\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-732583940",
+   "url": "https://www.zhihu.com/question/732583940",
+   "title": "如何评价《潜伏》里的戴笠？",
+   "content_html": "<p>[图片]</p><img src=\"https://pic2.zhimg.com/50/v2-509dcc3a282e725df8661e4902fa3c4b_b.jpg\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-55975283",
+   "url": "https://www.zhihu.com/question/55975283",
+   "title": "火车和铁路工作人员怎么看待铁路迷？",
+   "content_html": "<p>有工作人员本身就是爱好者吗？不是的话怎么看待铁路迷们？</p><img src=\"https://picx.zhimg.com/80/v2-7e4243207615009de7259eadb4b00bb2_1440w.webp?source=1def8aca\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2106055740213421800",
+   "url": "https://www.zhihu.com/question/2106055740213421862",
+   "title": "哪座城市的小吃让你至今念念不忘？每每想起来都会流口水，他们本地都有哪些出名好吃的美食？",
+   "content_html": "<img src=\"https://picx.zhimg.com/50/v2-c6000528e00e4a9dd657bbd5ee112467_b.jpg\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2095475799944122400",
+   "url": "https://www.zhihu.com/question/2095475799944122396",
+   "title": "试用期觉得工作不合适，应该趁早离职吗？",
+   "content_html": "<img src=\"https://pic4.zhimg.com/50/v2-c51a05761a44f9f53488cfd7d5a46dcd_b.jpg\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
+  },
+  {
+   "id": "zhihu-2113717825533756200",
+   "url": "https://www.zhihu.com/question/2113717825533756033",
+   "title": "今年你为工作烧过最值的一笔 Token 是什么？它换回了什么？",
+   "content_html": "<img src=\"https://pica.zhimg.com/50/v2-c09e138cbd85922064dd42a323caa284_b.jpg\" />",
+   "date_published": "Sat, 19 Dec 2026 20:09:50 GMT"
   }
  ]
 }
