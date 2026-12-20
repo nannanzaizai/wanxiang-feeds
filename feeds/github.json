@@ -2,105 +2,105 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-20 02:14:44）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-20 08:40:04）",
  "items": [
   {
    "id": "github-0",
    "url": "https://github.com/google/GNM",
    "title": "GNM",
    "content_html": "<p>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-1",
    "url": "https://github.com/Leonxlnx/cinetic",
    "title": "cinetic",
    "content_html": "<p>Cinematic launch films and motion design from code, directed by your coding agent.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-2",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "title": "agentic-awesome-skills",
    "content_html": "<p>3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-3",
    "url": "https://github.com/HiveForensics-AI/knolo-core",
    "title": "knolo-core",
    "content_html": "<p>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-4",
    "url": "https://github.com/mattpocock/skills",
    "title": "skills",
    "content_html": "<p>Skills for Real Engineers. Straight from my .agents directory.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-5",
    "url": "https://github.com/commaai/openpilot",
    "title": "openpilot",
    "content_html": "<p>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-6",
    "url": "https://github.com/fastrepl/anarlog",
    "title": "anarlog",
    "content_html": "<p>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/NVIDIA/physicsnemo",
    "title": "physicsnemo",
    "content_html": "<p>PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-8",
    "url": "https://github.com/antirez/ds4",
    "title": "ds4",
    "content_html": "<p>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-9",
    "url": "https://github.com/0x4m4/hexstrike-ai",
    "title": "hexstrike-ai",
    "content_html": "<p>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-10",
    "url": "https://github.com/seemoo-lab/openhaystack",
    "title": "openhaystack",
    "content_html": "<p>Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-11",
    "url": "https://github.com/immich-app/immich",
    "title": "immich",
    "content_html": "<p>High performance self-hosted photo and video management solution.</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-12",
    "url": "https://github.com/google-gemini/gemini-skills",
    "title": "gemini-skills",
    "content_html": "<p>Skills for the Gemini API, SDK and model/agent interactions</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   },
   {
    "id": "github-13",
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "title": "Vibe-Trading",
    "content_html": "<p>\"Vibe-Trading: Your Personal Trading Agent\"</p>",
-   "date_published": "Sun, 20 Dec 2026 02:14:44 GMT"
+   "date_published": "Sun, 20 Dec 2026 08:40:04 GMT"
   }
  ]
 }
