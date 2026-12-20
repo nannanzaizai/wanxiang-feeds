@@ -2,147 +2,133 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "36氪",
  "home_page_url": "https://m.36kr.com/hot-list-m",
- "description": "36氪热榜（via DailyHotApi · 生成于 2026-12-19 23:22:01）",
+ "description": "36氪热榜（via DailyHotApi · 生成于 2026-12-20 02:14:49）",
  "items": [
-  {
-   "id": "36kr-4080732487537797",
-   "url": "https://www.36kr.com/p/4080732487537797",
-   "title": "当智能变得廉价，真正值钱的是什么？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261122/v2_761c1c53d2174929b29efb4bfd00561a@1694@ai_oswg792272oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
-  },
-  {
-   "id": "36kr-4118320609660928",
-   "url": "https://www.36kr.com/p/4118320609660928",
-   "title": "刚刚，Gemini Helium来了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_7e334e10a043456fb6b50dd8d389462a@000000@ai_oswg402186oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
-  },
-  {
-   "id": "36kr-4118455825174793",
-   "url": "https://www.36kr.com/p/4118455825174793",
-   "title": "9点1氪丨民航局建议非必要不携带充电宝乘机；娃哈哈不少员工月薪只发四五百；获利5316万、罚没2.12亿，证监会巨额罚单落地",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_283f872900564e8ebc02fb2c1cf7cfd7@5892437_oswg81616oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
-  },
-  {
-   "id": "36kr-4118368645189897",
-   "url": "https://www.36kr.com/p/4118368645189897",
-   "title": "OpenAI首份公益报告出炉，12亿人在用的ChatGPT，被奥特曼紧急踩刹车",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_605cdfdadf6248beae8d7581e5528e44@000000@ai_oswg317375oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
-  },
   {
    "id": "36kr-4118543804600585",
    "url": "https://www.36kr.com/p/4118543804600585",
    "title": "终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_45cc98540b19444c8101e1638e75f3c0@000000@ai_oswg248935oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
-  },
-  {
-   "id": "36kr-4117288954155008",
-   "url": "https://www.36kr.com/p/4117288954155008",
-   "title": "假如给AI喂上1亿小时的脑电波......",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261218/v2_53add4a4dbbe4188812acb358ad6ae1c@6419480_oswg1153920oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
-  },
-  {
-   "id": "36kr-4118320614428935",
-   "url": "https://www.36kr.com/p/4118320614428935",
-   "title": "刚刚，Anthropic开源编程语言Rattle！Rust危？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_c3ca1c553e2f49a2acc41b5c12d48fdd@000000@ai_oswg303663oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118658869563401",
    "url": "https://www.36kr.com/p/4118658869563401",
    "title": "AI短剧，吃不了IP这碗“饭”",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_08cd3f84aeb0448cbab8a0b157366478@000000@ai_oswg22769oswg1080oswg460_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118689403998464",
    "url": "https://www.36kr.com/p/4118689403998464",
    "title": "第一批《复联5》受害者，已经欲哭无泪",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_60cfb92bc37f48008bec5f0748eda1c7@000000@ai_oswg588448oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118404893462784",
    "url": "https://www.36kr.com/p/4118404893462784",
    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_2a171b4dac7047a48dfba5b5d9d3505d@000000@ai_oswg341438oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
-   "id": "36kr-4117828983083009",
-   "url": "https://www.36kr.com/p/4117828983083009",
-   "title": "GPT-6.3 Astra封神视频，被打假了？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261218/v2_04ed4f1f86324cef8b0e12768fde8f64@000000@ai_oswg269219oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "id": "36kr-4119155897716740",
+   "url": "https://www.36kr.com/p/4119155897716740",
+   "title": "尊界“刹车门”水落石出，懂车帝：“唉”",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_84d2a65635d14da2bc275000a1c221e9@000000@ai_oswg209764oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118693550051588",
    "url": "https://www.36kr.com/p/4118693550051588",
    "title": "上海最火新潮牌，红杉、黑蚁、真格都投了",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_5e89dfe516ce49c38df00842d55367e2@000000@ai_oswg387884oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
-  },
-  {
-   "id": "36kr-4118479633371398",
-   "url": "https://www.36kr.com/p/4118479633371398",
-   "title": "36氪首发丨这家“航天级硅光”企业获国资、航天科工系等近亿融资，连续建链超6000小时",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_6f91d81903174a27ae4297bb6655dd5e@6221844_oswg921290oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
-  },
-  {
-   "id": "36kr-4118434823837319",
-   "url": "https://www.36kr.com/p/4118434823837319",
-   "title": "除了复原圆明园，GPT-6.3 还能干什么？我总结了10种玩法",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_e1224f738ad64b5b9ae05bb40f5e9908@000000_oswg53927oswg1080oswg459_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118775429271555",
    "url": "https://www.36kr.com/p/4118775429271555",
    "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al翻出几十年的旧账，接下来18个月会很难熬",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_bd491a4c3483410992f18d6c9c482d24@000000@ai_oswg339458oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118775036760322",
    "url": "https://www.36kr.com/p/4118775036760322",
    "title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_fd54e413aca34c139e9e731d1442515a@000000@ai_oswg236651oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
+  },
+  {
+   "id": "36kr-4118434823837319",
+   "url": "https://www.36kr.com/p/4118434823837319",
+   "title": "除了复原圆明园，GPT-6.3 还能干什么？我总结了10种玩法",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_e1224f738ad64b5b9ae05bb40f5e9908@000000_oswg53927oswg1080oswg459_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118788751316871",
    "url": "https://www.36kr.com/p/4118788751316871",
    "title": "怎么把普通内存卖得比HBM还赚钱，有人做到了",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_b5ec1be05b64430fb609a7e15da780e0@5892437@ai_oswg852160oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118595241496832",
    "url": "https://www.36kr.com/p/4118595241496832",
    "title": "机器人动起来的那部分成本，落在模拟芯片上",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_f3b2ae8c49d74705b1a9f53068d5ef76@000000@ai_oswg234950oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
+  },
+  {
+   "id": "36kr-4119515991971713",
+   "url": "https://www.36kr.com/p/4119515991971713",
+   "title": "Seedance 2.6更强了，但HappyWan更香？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261220/v2_3fdd9241ae9a4d4d9fa0a0441dbabca4@000000_oswg63928oswg1280oswg545_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118334831267842",
    "url": "https://www.36kr.com/p/4118334831267842",
    "title": "超30年老牌品牌易主了",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_6bff9873540d4dd2bf893bae9071a7e9@000000@ai_oswg267737oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   },
   {
    "id": "36kr-4118521360732424",
    "url": "https://www.36kr.com/p/4118521360732424",
    "title": "都在抢混合键合！",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_f6a2a4134ced4fb3896a67caa43a679f@000000@ai_oswg316566oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Sat, 19 Dec 2026 23:22:01 GMT"
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
+  },
+  {
+   "id": "36kr-4119103093788931",
+   "url": "https://www.36kr.com/p/4119103093788931",
+   "title": "赵露思的漂亮杂货被买爆，内娱“电子闺蜜”赚钱比谁都狠",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_748964aba18d40f590755753aaa90de6@000000@ai_oswg574839oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
+  },
+  {
+   "id": "36kr-4118974742730371",
+   "url": "https://www.36kr.com/p/4118974742730371",
+   "title": "连盲人都能跟着画眼影了，GPT-Live-1.2 到底强在哪？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261219/v2_cdd48520a99e4227b08e24cef0db07fe@000000_oswg45971oswg940oswg399_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
+  },
+  {
+   "id": "36kr-4081970420847753",
+   "url": "https://www.36kr.com/p/4081970420847753",
+   "title": "为什么说2030年前通用人工智能（AGI）就将实现？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261123/v2_87428c6e0f424cfe81ebbf85d01f87c2@1694@ai_oswg746795oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
+  },
+  {
+   "id": "36kr-4119920606597126",
+   "url": "https://www.36kr.com/p/4119920606597126",
+   "title": "中国公司全球化周报｜腾讯云与中东四家企业达成合作 / 戴盟机器人获数亿元战略融资",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261220/v2_4bee0c76234c460aac7c636a02d6be07@11918142_oswg315976oswg600oswg400_img_png\" />",
+   "date_published": "Sun, 20 Dec 2026 02:14:49 GMT"
   }
  ]
 }
