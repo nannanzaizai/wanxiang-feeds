@@ -2,126 +2,154 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-22 07:52:57）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-22 15:43:14）",
  "items": [
   {
    "id": "github-0",
-   "url": "https://github.com/sickn33/agentic-awesome-skills",
-   "title": "agentic-awesome-skills",
-   "content_html": "<p>3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "url": "https://github.com/NVIDIA/NOCA",
+   "title": "NOCA",
+   "content_html": "<p>NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-1",
-   "url": "https://github.com/Leonxlnx/cinetic",
-   "title": "cinetic",
-   "content_html": "<p>Cinematic launch films and motion design from code, directed by your coding agent.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
-  },
-  {
-   "id": "github-2",
    "url": "https://github.com/google/GNM",
    "title": "GNM",
    "content_html": "<p>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-2",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "title": "3FS",
+   "content_html": "<p>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-3",
-   "url": "https://github.com/openhackai/OpenHack",
-   "title": "OpenHack",
-   "content_html": "<p>The #1 Open Source Pentest Harness</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "title": "reverse-api-engineer",
+   "content_html": "<p>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-4",
-   "url": "https://github.com/debpalash/VoiceStudio",
-   "title": "VoiceStudio",
-   "content_html": "<p>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "url": "https://github.com/google/skills",
+   "title": "skills",
+   "content_html": "<p>Agent Skills for Google products and technologies</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-5",
-   "url": "https://github.com/fastrepl/anarlog",
-   "title": "anarlog",
-   "content_html": "<p>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "title": "agentic-awesome-skills",
+   "content_html": "<p>3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-6",
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "title": "Vibe-Trading",
    "content_html": "<p>\"Vibe-Trading: Your Personal Trading Agent\"</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/NVIDIA/garak",
    "title": "garak",
    "content_html": "<p>the LLM vulnerability scanner</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-8",
-   "url": "https://github.com/scenario-labs/skills",
-   "title": "skills",
-   "content_html": "<p>Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "url": "https://github.com/google-research/harness2",
+   "title": "harness2",
+   "content_html": "<p>harness2</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-9",
-   "url": "https://github.com/affaan-m/ECC",
-   "title": "ECC",
-   "content_html": "<p>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "url": "https://github.com/alibaba/open-code-review",
+   "title": "open-code-review",
+   "content_html": "<p>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-10",
-   "url": "https://github.com/1jehuang/jcode",
-   "title": "jcode",
-   "content_html": "<p>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "url": "https://github.com/openhackai/OpenHack",
+   "title": "OpenHack",
+   "content_html": "<p>The #1 Open Source Pentest Harness</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   },
   {
    "id": "github-11",
-   "url": "https://github.com/HuskerMinion/techo5",
-   "title": "techo5",
-   "content_html": "<p>Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
-  },
-  {
-   "id": "github-12",
-   "url": "https://github.com/HiveForensics-AI/knolo-core",
-   "title": "knolo-core",
-   "content_html": "<p>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
-  },
-  {
-   "id": "github-13",
-   "url": "https://github.com/anomalyco/rune",
-   "title": "rune",
-   "content_html": "<p>Rune: Native UI framework</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
-  },
-  {
-   "id": "github-14",
-   "url": "https://github.com/deepseek-ai/3FS",
-   "title": "3FS",
-   "content_html": "<p>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
-  },
-  {
-   "id": "github-15",
-   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-   "title": "daily_stock_analysis",
-   "content_html": "<p>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
-  },
-  {
-   "id": "github-16",
    "url": "https://github.com/MengTo/Skills",
    "title": "Skills",
    "content_html": "<p>Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</p>",
-   "date_published": "Tue, 22 Dec 2026 07:52:57 GMT"
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-12",
+   "url": "https://github.com/1jehuang/jcode",
+   "title": "jcode",
+   "content_html": "<p>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-13",
+   "url": "https://github.com/twbs/bootstrap",
+   "title": "bootstrap",
+   "content_html": "<p>The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-14",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "title": "ui-ux-pro-max-skill",
+   "content_html": "<p>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-15",
+   "url": "https://github.com/fastrepl/anarlog",
+   "title": "anarlog",
+   "content_html": "<p>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-16",
+   "url": "https://github.com/earendil-works/pi",
+   "title": "pi",
+   "content_html": "<p>AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-17",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "title": "transitions.dev",
+   "content_html": "<p>UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-18",
+   "url": "https://github.com/vitejs/vite",
+   "title": "vite",
+   "content_html": "<p>Next generation frontend tooling. It's fast!</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-19",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "title": "cinetic",
+   "content_html": "<p>Cinematic launch films and motion design from code, directed by your coding agent.</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
+  },
+  {
+   "id": "github-20",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "title": "Deep-Live-Cam",
+   "content_html": "<p>real time face swap and one-click video deepfake with only a single image</p>",
+   "date_published": "Tue, 22 Dec 2026 15:43:14 GMT"
   }
  ]
 }
