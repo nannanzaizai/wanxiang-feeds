@@ -2,357 +2,357 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "36氪",
  "home_page_url": "https://m.36kr.com/hot-list-m",
- "description": "36氪热榜（via DailyHotApi · 生成于 2026-12-23 08:36:10）",
+ "description": "36氪热榜（via DailyHotApi · 生成于 2026-12-23 21:11:17）",
  "items": [
-  {
-   "id": "36kr-4124060129824775",
-   "url": "https://www.36kr.com/p/4124060129824775",
-   "title": "8点1氪丨追觅俞浩发文感谢刘强东；日本东京房价大幅下跌，跌幅创纪录；字节超23亿元在上海拿地",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_cf478dfd7129417c921ce2987fe81214@5667365_oswg82810oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
   {
    "id": "36kr-4124026159157257",
    "url": "https://www.36kr.com/p/4124026159157257",
    "title": "突发，Anthropic一夜甩出222篇论文，密码学又大爆炸了",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_40c1daa90c774d70bba858a83c5397af@1743780481@ai_oswg995259oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   },
   {
-   "id": "36kr-4123229586593412",
-   "url": "https://www.36kr.com/p/4123229586593412",
-   "title": "谁能吃到最大的“追觅红利”？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_2271a03d784547f5821702601f8a7959@46958@ai_oswg803717oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123216155758592",
-   "url": "https://www.36kr.com/p/4123216155758592",
-   "title": "李飞飞同日硬刚OpenAI，不靠写代码建3D，1分钟造出可编辑三维世界",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_ece34437c0ce4e6686a0156528d95513@6100851_oswg538003oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124031574003717",
-   "url": "https://www.36kr.com/p/4124031574003717",
-   "title": "OpenAI万级AI紧急叫停，重启只敢放64个，3个月刹车41次",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_34a40234315a4c72af2c58755dd2d7d0@1743780481@ai_oswg827691oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124077355307271",
-   "url": "https://www.36kr.com/p/4124077355307271",
-   "title": "星舰一二级全部回收，人类航天正式告别“一次性时代”",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_f0a7d3135c8c4ba3ac9ba859246a9811@000000@ai_oswg403968oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "id": "36kr-4124060129824775",
+   "url": "https://www.36kr.com/p/4124060129824775",
+   "title": "8点1氪丨追觅俞浩发文感谢刘强东；日本东京房价大幅下跌，跌幅创纪录；字节超23亿元在上海拿地",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_cf478dfd7129417c921ce2987fe81214@5667365_oswg82810oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   },
   {
    "id": "36kr-4124172799037700",
    "url": "https://www.36kr.com/p/4124172799037700",
    "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_16ec21c27c624db9992fcb045547a6e9@000000@ai_oswg237835oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   },
   {
-   "id": "36kr-4123340393746435",
-   "url": "https://www.36kr.com/p/4123340393746435",
-   "title": "英伟达份额跌至50%，OpenAI换帅，硅谷顶级投资人对2027年AI的20个疯狂预测",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_db13152238e04759a90223d77bcae3c1@46958@ai_oswg880278oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123340421025801",
-   "url": "https://www.36kr.com/p/4123340421025801",
-   "title": "盘点2026：人类拼尽全力，AI却成了年度最大赢家",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_adccaceffb3f49c7be0f88f9b7a18390@46958@ai_oswg756408oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4122969170792450",
-   "url": "https://www.36kr.com/p/4122969170792450",
-   "title": "使用Claude的最好方法就是卸载Claude",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_0e6bd6005d034d4b878e17b19f72c378@6100851_oswg866008oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124039920996358",
-   "url": "https://www.36kr.com/p/4124039920996358",
-   "title": "奇点已至，刚刚，Claude Code之父发表长文：人类只剩想象力",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_950b6fe5837641fe991fce7dfed8fb48@1743780481@ai_oswg778299oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124148183076864",
-   "url": "https://www.36kr.com/p/4124148183076864",
-   "title": "Anthropic新模型Model 8曝光，RSI再逼近：AI主导51%研发、代码修改近乎全自动",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_de01fcb640ba4f8d9d00613b61cfb5e3@000000@ai_oswg398213oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124213974079110",
-   "url": "https://www.36kr.com/p/4124213974079110",
-   "title": "从200万字到4分钱，Kimi 的杨植麟变了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_db0dfe300092481f9e4cb6a74a449a6a@1743780481@ai_oswg980880oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124220437172489",
-   "url": "https://www.36kr.com/p/4124220437172489",
-   "title": "全球首个AI，ChatGPT纯手打45小时，独自通关「我的世界」",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_2676f55dd63345ab8b4244adb4cd6612@1743780481@ai_oswg698284oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123273347127173",
-   "url": "https://www.36kr.com/p/4123273347127173",
-   "title": "一单270万，AI圈最隐秘的暴富生意",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_8aa81c2cf1bf4e138cf7d27d5fcfaf02@46958@ai_oswg948129oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123331972747272",
-   "url": "https://www.36kr.com/p/4123331972747272",
-   "title": "Opus 5.6 实测：失去信任的旗舰模型，拿了第一也留不住用户",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_ca63e66788284a2ca7aceae85a2c7aab@6100851_oswg960458oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124112897069315",
-   "url": "https://www.36kr.com/p/4124112897069315",
-   "title": "“一辈子就这一次”，终于骗不动年轻人了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_a51642a6404546758152ba5481bfb24e@1743780481@ai_oswg916343oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123280544028552",
-   "url": "https://www.36kr.com/p/4123280544028552",
-   "title": "杨植麟和梁文锋，争当“闪电侠”",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_9c72c74d82d74c7096b3b5a444a462ea@46958@ai_oswg931215oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123242557837315",
-   "url": "https://www.36kr.com/p/4123242557837315",
-   "title": "华尔街怎么就信不过OpenAI和Anthropic？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_c649e628129f4694b2e6216397910ea7@000000@ai_oswg242325oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124197311647750",
-   "url": "https://www.36kr.com/p/4124197311647750",
-   "title": "「没有希望了」马斯克一句话引爆恐慌：连Meta都难借钱，你们更没戏",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_159dc6cb42d047088f040a0a1a40bfd8@1743780481@ai_oswg961068oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124281848287236",
-   "url": "https://www.36kr.com/p/4124281848287236",
-   "title": "刚重掌英伟达，黄仁勋就开始为离场做准备：亲手写下 CEO 接班人计划，部分芯片只租不卖",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_383e4798ea584c559c2012ab144fd4e6@000000@ai_oswg375289oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123415246737410",
-   "url": "https://www.36kr.com/p/4123415246737410",
-   "title": "算力阶级",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_f10bb529fc5747b2a23046711e5a305c@000000@ai_oswg218119oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123340028923907",
-   "url": "https://www.36kr.com/p/4123340028923907",
-   "title": "小红书入局众筹，能创造新土壤吗？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_14857eebf0b94065982486d97a11e323@46958@ai_oswg633316oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123313445361541",
-   "url": "https://www.36kr.com/p/4123313445361541",
-   "title": "字节的2026：一个豆包，两种生意",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_1cecb37740674dabb5030b49450b10d9@46958@ai_oswg716359oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124268919771401",
-   "url": "https://www.36kr.com/p/4124268919771401",
-   "title": "人口，扎堆流入珠三角",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_34c6cf3bb209422c83b458db02eb58ee@5895420@ai_oswg1052037oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124115414405123",
-   "url": "https://www.36kr.com/p/4124115414405123",
-   "title": "刘强东出手，俞浩低头",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_85b1175f7cde468784f03a81a380ba93@000000@ai_oswg384386oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123272097042692",
-   "url": "https://www.36kr.com/p/4123272097042692",
-   "title": "裁掉所有程序员，第二天让AI上线补丁，200人游戏工作室全面转向AI，CEO：我们不再需要“手写代码”的人",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_097f298a624a426c8fc1c1e5bed09709@46958@ai_oswg921202oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124080886894851",
-   "url": "https://www.36kr.com/p/4124080886894851",
-   "title": "一座难求，韩国年销近8000万的“针织咖啡馆”，国内多城蹿红",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_24c5afd3f124498397b80755fefa2f96@000000@ai_oswg326399oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4084977126058624",
-   "url": "https://www.36kr.com/p/4084977126058624",
-   "title": "如何应对AI末日逼近：你当下最需要这七项技能",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261125/v2_12b77d7863bb4aa695a24237df22a112@1694@ai_oswg864238oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124219104006146",
-   "url": "https://www.36kr.com/p/4124219104006146",
-   "title": "坏，Claude真把职场宫斗那套学会了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_73679e36e2c14a5591b91eb6b45df871@000000@ai_oswg180812oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123236133640064",
-   "url": "https://www.36kr.com/p/4123236133640064",
-   "title": "蔚来如何养活理想？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_3cfddfb1131e4b388589fb99792cef40@46958@ai_oswg896171oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123415918333956",
-   "url": "https://www.36kr.com/p/4123415918333956",
-   "title": "技术力如何变成定价底气？从智能硬件看高客单新品出海",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_3a91430e07d94ff58d4d9030353e6773@000000_oswg37102oswg1280oswg545_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123053768183816",
-   "url": "https://www.36kr.com/p/4123053768183816",
-   "title": "红杉、宁德投了一台数字阻力训练器，售价上万元，超九成NBA球队采购 ｜Insight全球",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_4c7efefea4b745389d56ca154b2d7607@6022551_oswg88635oswg1053oswg495_img_jpeg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124028127236102",
-   "url": "https://www.36kr.com/p/4124028127236102",
-   "title": "马斯克再创历史，星舰两级火箭首次完整回收，均可直接复飞",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_cc1998b42f4b43b29054a2c1f8859d45@000000@ai_oswg333475oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4122960705099399",
-   "url": "https://www.36kr.com/p/4122960705099399",
-   "title": "河南10美元一克拉钻石，干翻百年巨头戴比尔斯",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_12c4736ee6314462a24ffc4ee304f967@46958@ai_oswg772583oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "id": "36kr-4124031574003717",
+   "url": "https://www.36kr.com/p/4124031574003717",
+   "title": "OpenAI万级AI紧急叫停，重启只敢放64个，3个月刹车41次",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_34a40234315a4c72af2c58755dd2d7d0@1743780481@ai_oswg827691oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   },
   {
    "id": "36kr-4124422316150791",
    "url": "https://www.36kr.com/p/4124422316150791",
    "title": "Claude被曝对中文降智，官方暗改代码被抓现行，社区骂翻了",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_cea92cb8d60a4112812a3e33892f214a@000000@ai_oswg184211oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   },
   {
-   "id": "36kr-4123171113488647",
-   "url": "https://www.36kr.com/p/4123171113488647",
-   "title": "正在消失的律所实习生",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_8351b156f2824f02b3aa023d96b46aa0@000000@ai_oswg251416oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123385691592329",
-   "url": "https://www.36kr.com/p/4123385691592329",
-   "title": "英伟达5年前老显卡突然上架，老黄这是发福利还是割韭菜？",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_662e4876529f444bb64bc05b2929f882@1743780481@ai_oswg964001oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4083777705323141",
-   "url": "https://www.36kr.com/p/4083777705323141",
-   "title": "带团队20年，这五件事我再也不在乎了",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261124/v2_6fc360a7f7f64a19ab05b641754f0000@1694_oswg414627oswg600oswg400_img_png\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124244061884673",
-   "url": "https://www.36kr.com/p/4124244061884673",
-   "title": "这些网红“年度平替”，硬控年轻人一整年",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_a2c196a7be614fc4917e1a226f0ad9af@5895420@ai_oswg1020215oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124130597574278",
-   "url": "https://www.36kr.com/p/4124130597574278",
-   "title": "OpenAI把广告公司装进了ChatGPT，乙方瑟瑟发抖",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_c1612644aae7435ab9ff432b5554926d@000000_oswg156446oswg1280oswg545_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124243594743811",
-   "url": "https://www.36kr.com/p/4124243594743811",
-   "title": "冷却的AI股市狂热在转向",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_93eaea947e98412db6ed04fdb68dc925@000000@ai_oswg315076oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124115055890689",
-   "url": "https://www.36kr.com/p/4124115055890689",
-   "title": "黄仁勋还是不立“太子”",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_d4e85b0a6dc94a669cff0dfc25dae113@000000@ai_oswg470738oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123277299308164",
-   "url": "https://www.36kr.com/p/4123277299308164",
-   "title": "大模型，天天都有“新王登基”",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_333b6eaeffd6422dbb10510d62dbd2c3@46958@ai_oswg766815oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4123272031440905",
-   "url": "https://www.36kr.com/p/4123272031440905",
-   "title": "官网、App接连宕机数周，原以为是技术故障，CEO终于承认：一直在遭受AI攻击，不得不主动关停系统",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_1aed62c601554f37a8d83c54ac4a5de0@46958@ai_oswg771280oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
-  },
-  {
-   "id": "36kr-4124186063048960",
-   "url": "https://www.36kr.com/p/4124186063048960",
-   "title": "年平均温度19度，被称为小法国，冯小刚捧不红却无比宝藏的西南小城",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_64b5105391134afa931ec28c9d39d94e@5895420_oswg1143186oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "id": "36kr-4124077355307271",
+   "url": "https://www.36kr.com/p/4124077355307271",
+   "title": "星舰一二级全部回收，人类航天正式告别“一次性时代”",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_f0a7d3135c8c4ba3ac9ba859246a9811@000000@ai_oswg403968oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   },
   {
    "id": "36kr-4124311340126212",
    "url": "https://www.36kr.com/p/4124311340126212",
    "title": "刘强东出手了，俞浩肯收手吗？",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_a7eb2355f75e48469ce51cc1a3899efa@000000@ai_oswg227840oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124039920996358",
+   "url": "https://www.36kr.com/p/4124039920996358",
+   "title": "奇点已至，刚刚，Claude Code之父发表长文：人类只剩想象力",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_950b6fe5837641fe991fce7dfed8fb48@1743780481@ai_oswg778299oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124220437172489",
+   "url": "https://www.36kr.com/p/4124220437172489",
+   "title": "全球首个AI，ChatGPT纯手打45小时，独自通关「我的世界」",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_2676f55dd63345ab8b4244adb4cd6612@1743780481@ai_oswg698284oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124213974079110",
+   "url": "https://www.36kr.com/p/4124213974079110",
+   "title": "从200万字到4分钱，Kimi 的杨植麟变了",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_db0dfe300092481f9e4cb6a74a449a6a@1743780481@ai_oswg980880oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124665853317126",
+   "url": "https://www.36kr.com/p/4124665853317126",
+   "title": "GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_bc437a469aef48a6b36485847a1ca4a7@46958@ai_oswg761616oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124148183076864",
+   "url": "https://www.36kr.com/p/4124148183076864",
+   "title": "Anthropic新模型Model 8曝光，RSI再逼近：AI主导51%研发、代码修改近乎全自动",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_de01fcb640ba4f8d9d00613b61cfb5e3@000000@ai_oswg398213oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124522845573377",
+   "url": "https://www.36kr.com/p/4124522845573377",
+   "title": "DeepSeek开到1000万招人",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_2a45112aad9340f9a93d6325f144498e@000000@ai_oswg212272oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124112897069315",
+   "url": "https://www.36kr.com/p/4124112897069315",
+   "title": "“一辈子就这一次”，终于骗不动年轻人了",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_a51642a6404546758152ba5481bfb24e@1743780481@ai_oswg916343oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124080886894851",
+   "url": "https://www.36kr.com/p/4124080886894851",
+   "title": "一座难求，韩国年销近8000万的“针织咖啡馆”，国内多城蹿红",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_24c5afd3f124498397b80755fefa2f96@000000@ai_oswg326399oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124281848287236",
+   "url": "https://www.36kr.com/p/4124281848287236",
+   "title": "刚重掌英伟达，黄仁勋就开始为离场做准备：亲手写下 CEO 接班人计划，部分芯片只租不卖",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_383e4798ea584c559c2012ab144fd4e6@000000@ai_oswg375289oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124197311647750",
+   "url": "https://www.36kr.com/p/4124197311647750",
+   "title": "「没有希望了」马斯克一句话引爆恐慌：连Meta都难借钱，你们更没戏",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_159dc6cb42d047088f040a0a1a40bfd8@1743780481@ai_oswg961068oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124268919771401",
+   "url": "https://www.36kr.com/p/4124268919771401",
+   "title": "人口，扎堆流入珠三角",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_34c6cf3bb209422c83b458db02eb58ee@5895420@ai_oswg1052037oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4123415246737410",
+   "url": "https://www.36kr.com/p/4123415246737410",
+   "title": "算力阶级",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_f10bb529fc5747b2a23046711e5a305c@000000@ai_oswg218119oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4123053768183816",
+   "url": "https://www.36kr.com/p/4123053768183816",
+   "title": "红杉、宁德投了一台数字阻力训练器，售价上万元，超九成NBA球队采购 ｜Insight全球",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_4c7efefea4b745389d56ca154b2d7607@6022551_oswg88635oswg1053oswg495_img_jpeg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124115414405123",
+   "url": "https://www.36kr.com/p/4124115414405123",
+   "title": "刘强东出手，俞浩低头",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_85b1175f7cde468784f03a81a380ba93@000000@ai_oswg384386oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124219104006146",
+   "url": "https://www.36kr.com/p/4124219104006146",
+   "title": "坏，Claude真把职场宫斗那套学会了",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_73679e36e2c14a5591b91eb6b45df871@000000@ai_oswg180812oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4084977126058624",
+   "url": "https://www.36kr.com/p/4084977126058624",
+   "title": "如何应对AI末日逼近：你当下最需要这七项技能",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261125/v2_12b77d7863bb4aa695a24237df22a112@1694@ai_oswg864238oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124130597574278",
+   "url": "https://www.36kr.com/p/4124130597574278",
+   "title": "OpenAI把广告公司装进了ChatGPT，乙方瑟瑟发抖",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_c1612644aae7435ab9ff432b5554926d@000000_oswg156446oswg1280oswg545_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124186063048960",
+   "url": "https://www.36kr.com/p/4124186063048960",
+   "title": "年平均温度19度，被称为小法国，冯小刚捧不红却无比宝藏的西南小城",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_64b5105391134afa931ec28c9d39d94e@5895420_oswg1143186oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124243594743811",
+   "url": "https://www.36kr.com/p/4124243594743811",
+   "title": "冷却的AI股市狂热在转向",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_93eaea947e98412db6ed04fdb68dc925@000000@ai_oswg315076oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124028127236102",
+   "url": "https://www.36kr.com/p/4124028127236102",
+   "title": "马斯克再创历史，星舰两级火箭首次完整回收，均可直接复飞",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_cc1998b42f4b43b29054a2c1f8859d45@000000@ai_oswg333475oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4123385691592329",
+   "url": "https://www.36kr.com/p/4123385691592329",
+   "title": "英伟达5年前老显卡突然上架，老黄这是发福利还是割韭菜？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_662e4876529f444bb64bc05b2929f882@1743780481@ai_oswg964001oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124704492671238",
+   "url": "https://www.36kr.com/p/4124704492671238",
+   "title": "让ChatGPT给你写一封年终信，可能是今年最流行的赛博算命",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_f60b596d3295478f988474f994123958@000000@ai_oswg222237oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124433143926786",
+   "url": "https://www.36kr.com/p/4124433143926786",
+   "title": "Claude王牌Model 7露出阴谋家一面，学会隐藏思维链，默算能力狂飙3.5年",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_d3ff8002224843e1af06f89f00576b03@46958@ai_oswg839943oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124244061884673",
+   "url": "https://www.36kr.com/p/4124244061884673",
+   "title": "这些网红“年度平替”，硬控年轻人一整年",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_a2c196a7be614fc4917e1a226f0ad9af@5895420@ai_oswg1020215oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4083777705323141",
+   "url": "https://www.36kr.com/p/4083777705323141",
+   "title": "带团队20年，这五件事我再也不在乎了",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261124/v2_6fc360a7f7f64a19ab05b641754f0000@1694_oswg414627oswg600oswg400_img_png\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   },
   {
    "id": "36kr-4123024719188232",
    "url": "https://www.36kr.com/p/4123024719188232",
    "title": "每六户中国家庭就有一户在用，美团帮家庭健康主理人解决了什么？",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_2f37b559afe643269878fd83ee27a589@39566_oswg454068oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   },
   {
-   "id": "36kr-4123560833290241",
-   "url": "https://www.36kr.com/p/4123560833290241",
-   "title": "大逆袭，一批中国新游杀穿了：三七全球第1，鹰角第3，深圳黑马第9",
-   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_e4e2d6151dee4e108246e36138f3fdc6@000000@ai_oswg215693oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "id": "36kr-4124115055890689",
+   "url": "https://www.36kr.com/p/4124115055890689",
+   "title": "黄仁勋还是不立“太子”",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_d4e85b0a6dc94a669cff0dfc25dae113@000000@ai_oswg470738oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124390602690563",
+   "url": "https://www.36kr.com/p/4124390602690563",
+   "title": "被大模型加速的“廉价”知识",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_1a8be4ccf66c46a09abaaf8003628cf9@46958@ai_oswg682112oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   },
   {
    "id": "36kr-4124235499542152",
    "url": "https://www.36kr.com/p/4124235499542152",
    "title": "常规疫苗已进入垃圾时间",
    "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_cebadc3c94934aba9301fa9c15dd5137@1743780481@ai_oswg982671oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
-   "date_published": "Wed, 23 Dec 2026 08:36:10 GMT"
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4123560833290241",
+   "url": "https://www.36kr.com/p/4123560833290241",
+   "title": "大逆袭，一批中国新游杀穿了：三七全球第1，鹰角第3，深圳黑马第9",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261222/v2_e4e2d6151dee4e108246e36138f3fdc6@000000@ai_oswg215693oswg1536oswg1536_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124140355262084",
+   "url": "https://www.36kr.com/p/4124140355262084",
+   "title": "内蒙首富煤老板，40亿砸出巨无霸酒店群",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_349f1b96c5d54e17a6dc29e5469e87f8@5895420@ai_oswg836313oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124464587446146",
+   "url": "https://www.36kr.com/p/4124464587446146",
+   "title": "抖快红B年末提速，AI互动内容下半场拼什么？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_b872ca40b1c445f3973d635a730ced8b@000000_oswg166599oswg1280oswg545_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124095162437888",
+   "url": "https://www.36kr.com/p/4124095162437888",
+   "title": "席卷咖啡店的网红单品，一半人上瘾、一半人嫌弃像“大料泡水”",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_610b6756e13d40dda2f3a9798ce36fd1@000000@ai_oswg435389oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124290545078536",
+   "url": "https://www.36kr.com/p/4124290545078536",
+   "title": "如何才能做一个低熵体职场人？",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_e83aa11898264308ac238d38bca74099@000000@ai_oswg297476oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124754627334663",
+   "url": "https://www.36kr.com/p/4124754627334663",
+   "title": "英伟达，今年豪掷700亿美元押注AI行业",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_4c88af6d31134dfd87886f0af65fc136@46958@ai_oswg659750oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124304834728197",
+   "url": "https://www.36kr.com/p/4124304834728197",
+   "title": "物价超低，鲜花不断，水果自由！去这座宝藏小城，过20℃温暖冬天",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_8314f41e405b4e8cb5797635fbad2ef8@5895420_oswg1210479oswg1053oswg495_img_png?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124247837626625",
+   "url": "https://www.36kr.com/p/4124247837626625",
+   "title": "那些在苏客松开始的故事，后来怎么样了？｜Live Notes",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_96721d15f6044c06ac2c650fd48de872@6438729_oswg210690oswg1053oswg495_img_jpg?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124745728053768",
+   "url": "https://www.36kr.com/p/4124745728053768",
+   "title": "OpenAI越强，宇树的路可能越对",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_8a5141ad7ba24bfa8542543e77b14440@46958@ai_oswg808485oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4082565175776386",
+   "url": "https://www.36kr.com/p/4082565175776386",
+   "title": "人工智能、居家办公与应届毕业生就业市场",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261124/v2_bee93847bce449c2b90468c2ed2ab4db@1694@ai_oswg855514oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124349806678020",
+   "url": "https://www.36kr.com/p/4124349806678020",
+   "title": "同事离职后，我才知道自己的工资有多低",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_94598cddec4a40719ec6762d800f5352@000000@ai_oswg193025oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124211596333057",
+   "url": "https://www.36kr.com/p/4124211596333057",
+   "title": "36氪首发丨芯片级超声平台公司连续完成两轮融资，启明、吉利资本领投",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_cf3cb9eee1634a9eb968d869cb14741e@000000_oswg107442oswg1280oswg544_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124521133233800",
+   "url": "https://www.36kr.com/p/4124521133233800",
+   "title": "翻完CES 2027创新奖名单，我发现AI硬件终于开始「干正事」了",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_2ed2b869336640af8612566c0a869343@46958@ai_oswg786315oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
+  },
+  {
+   "id": "36kr-4124114417144068",
+   "url": "https://www.36kr.com/p/4124114417144068",
+   "title": "卡特彼勒：一台黄色机器穿越百年周期",
+   "content_html": "<img src=\"https://img.36krcdn.com/hsossms/20261223/v2_4b064555b1d74c1d96cf9c6098b760ec@000000@ai_oswg335837oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg\" />",
+   "date_published": "Wed, 23 Dec 2026 21:11:17 GMT"
   }
  ]
 }
