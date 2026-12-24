@@ -1,8 +1,8 @@
 {
  "version": "https://jsonfeed.org/version/1.1",
  "title": "万象热榜索引",
- "generated_at": "2026-12-23 21:11:21",
- "total_items": 507,
+ "generated_at": "2026-12-24 01:45:12",
+ "total_items": 512,
  "feeds": [
   {
    "platform": "zhihu",
@@ -10,7 +10,7 @@
    "items": 30,
    "thumbs": 30,
    "file": "zhihu.json",
-   "bytes": 51745,
+   "bytes": 67974,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -20,7 +20,7 @@
    "items": 51,
    "thumbs": 0,
    "file": "weibo.json",
-   "bytes": 18765,
+   "bytes": 19415,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -30,7 +30,7 @@
    "items": 100,
    "thumbs": 100,
    "file": "bilibili.json",
-   "bytes": 47439,
+   "bytes": 46857,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -40,7 +40,7 @@
    "items": 50,
    "thumbs": 50,
    "file": "toutiao.json",
-   "bytes": 24604,
+   "bytes": 24421,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -50,27 +50,27 @@
    "items": 50,
    "thumbs": 0,
    "file": "douyin.json",
-   "bytes": 12641,
+   "bytes": 12595,
    "img_fixed": 0,
    "img_dropped": 0
   },
   {
    "platform": "juejin",
    "name": "掘金热榜",
-   "items": 49,
+   "items": 50,
    "thumbs": 0,
    "file": "juejin.json",
-   "bytes": 17066,
+   "bytes": 17555,
    "img_fixed": 0,
    "img_dropped": 0
   },
   {
    "platform": "github",
    "name": "GitHub Trending",
-   "items": 19,
+   "items": 23,
    "thumbs": 0,
    "file": "github.json",
-   "bytes": 5558,
+   "bytes": 6706,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -90,7 +90,7 @@
    "items": 50,
    "thumbs": 50,
    "file": "36kr.json",
-   "bytes": 22296,
+   "bytes": 22599,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -110,15 +110,15 @@
    "items": 20,
    "thumbs": 20,
    "file": "thepaper.json",
-   "bytes": 7725,
+   "bytes": 7827,
    "img_fixed": 0,
    "img_dropped": 0
   }
  ],
  "merged": {
   "file": "all.json",
-  "items": 501,
-  "bytes": 271223,
+  "items": 506,
+  "bytes": 289625,
   "platforms": 11
  }
 }
