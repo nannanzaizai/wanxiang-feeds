@@ -2,357 +2,287 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "稀土掘金",
  "home_page_url": "https://juejin.cn/hot/articles",
- "description": "掘金热榜（via DailyHotApi · 生成于 2026-12-24 08:36:04）",
+ "description": "掘金热榜（via DailyHotApi · 生成于 2026-12-24 15:53:39）",
  "items": [
   {
    "id": "juejin-7721908500590739510",
    "url": "https://juejin.cn/post/7721908500590739510",
    "title": "2026年 AI Coding最佳实践",
    "content_html": "<p>2026年 AI Coding最佳实践</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7722305708806176806",
    "url": "https://juejin.cn/post/7722305708806176806",
    "title": "为什么大厂前端出来，在小公司反而干不下去？",
    "content_html": "<p>为什么大厂前端出来，在小公司反而干不下去？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7721649901454000164",
    "url": "https://juejin.cn/post/7721649901454000164",
    "title": "Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token",
    "content_html": "<p>Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722023331121135656",
-   "url": "https://juejin.cn/post/7722023331121135656",
-   "title": "GPT-Ada 再次论证了大睡理论的合理性",
-   "content_html": "<p>GPT-Ada 再次论证了大睡理论的合理性</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721590941194567730",
-   "url": "https://juejin.cn/post/7721590941194567730",
-   "title": "一个前端工程师的 Java 后端学习之旅",
-   "content_html": "<p>一个前端工程师的 Java 后端学习之旅</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7722404239180300338",
    "url": "https://juejin.cn/post/7722404239180300338",
    "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
    "content_html": "<p>我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
-   "id": "juejin-7721960987288944666",
-   "url": "https://juejin.cn/post/7721960987288944666",
-   "title": "2026 年 12 月最新 Skill 推荐：15 个高星 Skills + 6 个实测 MCP，编程办公一步到位",
-   "content_html": "<p>2026 年 12 月最新 Skill 推荐：15 个高星 Skills + 6 个实测 MCP，编程办公一步到位</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721559128947507209",
-   "url": "https://juejin.cn/post/7721559128947507209",
-   "title": "2026 JueJinXLab 年度大会将于 12 月 26 日在深圳举行，四大分会场议程公布",
-   "content_html": "<p>2026 JueJinXLab 年度大会将于 12 月 26 日在深圳举行，四大分会场议程公布</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "id": "juejin-7722023331121135656",
+   "url": "https://juejin.cn/post/7722023331121135656",
+   "title": "GPT-Ada 再次论证了大睡理论的合理性",
+   "content_html": "<p>GPT-Ada 再次论证了大睡理论的合理性</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7722332039302709284",
    "url": "https://juejin.cn/post/7722332039302709284",
    "title": "写给 Captain 的一封信",
    "content_html": "<p>写给 Captain 的一封信</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7721650140255813683",
    "url": "https://juejin.cn/post/7721650140255813683",
    "title": "Rust 又出了一个跨平台 GUI 框架，基于 Skia",
    "content_html": "<p>Rust 又出了一个跨平台 GUI 框架，基于 Skia</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722015328831225871",
-   "url": "https://juejin.cn/post/7722015328831225871",
-   "title": "操，GPT给我骂爽了",
-   "content_html": "<p>操，GPT给我骂爽了</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7721932225416773641",
    "url": "https://juejin.cn/post/7721932225416773641",
    "title": "我用 Tiptap 做了一款万能排版编辑器",
    "content_html": "<p>我用 Tiptap 做了一款万能排版编辑器</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721788891703656475",
-   "url": "https://juejin.cn/post/7721788891703656475",
-   "title": "Rattle 与 MoonBit，谁才是 Rust 的替代者？",
-   "content_html": "<p>Rattle 与 MoonBit，谁才是 Rust 的替代者？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7721920019420299318",
    "url": "https://juejin.cn/post/7721920019420299318",
    "title": "分享4 个高颜值 WebGL 3D 圣诞网页（附技术拆解与开源源码）",
    "content_html": "<p>分享4 个高颜值 WebGL 3D 圣诞网页（附技术拆解与开源源码）</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
-   "id": "juejin-7721604146080006187",
-   "url": "https://juejin.cn/post/7721604146080006187",
-   "title": "我只想改个UI样式，不想先替 AI 找半天代码。装上我这个插件实现你的梦想",
-   "content_html": "<p>我只想改个UI样式，不想先替 AI 找半天代码。装上我这个插件实现你的梦想</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721932225416478729",
-   "url": "https://juejin.cn/post/7721932225416478729",
-   "title": "TypeScript 7.1 支持 .vue、.sql、.toml 文件的类型检查和跳转",
-   "content_html": "<p>TypeScript 7.1 支持 .vue、.sql、.toml 文件的类型检查和跳转</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "id": "juejin-7721788891703656475",
+   "url": "https://juejin.cn/post/7721788891703656475",
+   "title": "Rattle 与 MoonBit，谁才是 Rust 的替代者？",
+   "content_html": "<p>Rattle 与 MoonBit，谁才是 Rust 的替代者？</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7721681300860518442",
    "url": "https://juejin.cn/post/7721681300860518442",
    "title": "我把首屏 JS 从 2.1MB 砍到 380KB：不是换框架，是删依赖",
    "content_html": "<p>我把首屏 JS 从 2.1MB 砍到 380KB：不是换框架，是删依赖</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722509086143774770",
-   "url": "https://juejin.cn/post/7722509086143774770",
-   "title": "我和 GPT-6.3 Astra 做游戏的两天，从二郎腿到痛哭流涕",
-   "content_html": "<p>我和 GPT-6.3 Astra 做游戏的两天，从二郎腿到痛哭流涕</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721580598591111231",
-   "url": "https://juejin.cn/post/7721580598591111231",
-   "title": "WebGPU 从零写 3D 游戏：不用引擎和素材",
-   "content_html": "<p>WebGPU 从零写 3D 游戏：不用引擎和素材</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721965067367170084",
-   "url": "https://juejin.cn/post/7721965067367170084",
-   "title": "支付系统就该这么设计（万能通用），稳的一批！",
-   "content_html": "<p>支付系统就该这么设计（万能通用），稳的一批！</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721582591594446867",
-   "url": "https://juejin.cn/post/7721582591594446867",
-   "title": "我用 Seedance 2.6 拍了条30秒地铁动作戏，AI 视频终于能“打”了！",
-   "content_html": "<p>我用 Seedance 2.6 拍了条30秒地铁动作戏，AI 视频终于能“打”了！</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721580598590963775",
-   "url": "https://juejin.cn/post/7721580598590963775",
-   "title": "同事乱用 Redis 卡爆，我真是醉了...",
-   "content_html": "<p>同事乱用 Redis 卡爆，我真是醉了...</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722011191166877705",
-   "url": "https://juejin.cn/post/7722011191166877705",
-   "title": "Shorebird 终于支持 Flutter 资源热更新了，这波算是填了大坑了",
-   "content_html": "<p>Shorebird 终于支持 Flutter 资源热更新了，这波算是填了大坑了</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721967598472478755",
-   "url": "https://juejin.cn/post/7721967598472478755",
-   "title": "工作十年，面试却栽在 ConcurrentHashMap 上：我们到底沉淀了什么？",
-   "content_html": "<p>工作十年，面试却栽在 ConcurrentHashMap 上：我们到底沉淀了什么？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721664752874979362",
-   "url": "https://juejin.cn/post/7721664752874979362",
-   "title": "Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型，我整理成了能自测的一张表",
-   "content_html": "<p>Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型，我整理成了能自测的一张表</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722398317083394057",
-   "url": "https://juejin.cn/post/7722398317083394057",
-   "title": "C 盘爆红半年，用了电脑管家也没用，直到我在 GitHub 挖到这个开源神器",
-   "content_html": "<p>C 盘爆红半年，用了电脑管家也没用，直到我在 GitHub 挖到这个开源神器</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7722381974254452787",
    "url": "https://juejin.cn/post/7722381974254452787",
    "title": "2026 年度大事件复盘",
    "content_html": "<p>2026 年度大事件复盘</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721267154369609768",
-   "url": "https://juejin.cn/post/7721267154369609768",
-   "title": "前端转 AI Agent ③：管住 AI 的工程约定——从\"对话式\"到\"规范驱动\"",
-   "content_html": "<p>前端转 AI Agent ③：管住 AI 的工程约定——从\"对话式\"到\"规范驱动\"</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721611660502302754",
-   "url": "https://juejin.cn/post/7721611660502302754",
-   "title": "你真的了解 Agent 中的 Function Call 吗？",
-   "content_html": "<p>你真的了解 Agent 中的 Function Call 吗？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721566370794389523",
-   "url": "https://juejin.cn/post/7721566370794389523",
-   "title": "MySQL 亿级数据慢查询优化：从 23 秒到 0.04 秒的真实实战案例（附 EXPLAIN 深度剖析）",
-   "content_html": "<p>MySQL 亿级数据慢查询优化：从 23 秒到 0.04 秒的真实实战案例（附 EXPLAIN 深度剖析）</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722026199689543707",
-   "url": "https://juejin.cn/post/7722026199689543707",
-   "title": "OpenAI模型跑偏3天：办婚礼训女儿，监控看见了却没报警",
-   "content_html": "<p>OpenAI模型跑偏3天：办婚礼训女儿，监控看见了却没报警</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722149196346310710",
-   "url": "https://juejin.cn/post/7722149196346310710",
-   "title": "Anthropic 不让人研究预训练，7000 个仓库把它拉黑",
-   "content_html": "<p>Anthropic 不让人研究预训练，7000 个仓库把它拉黑</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721694272118439955",
-   "url": "https://juejin.cn/post/7721694272118439955",
-   "title": "不看跑分：拿鹈鹕、连锁机关、坦克大战和机械表，实测 Claude 5.6",
-   "content_html": "<p>不看跑分：拿鹈鹕、连锁机关、坦克大战和机械表，实测 Claude 5.6</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722320860983820339",
-   "url": "https://juejin.cn/post/7722320860983820339",
-   "title": "彻底成功！我用 WorkBuddy + Obsidian 搭了一套个人专属知识库",
-   "content_html": "<p>彻底成功！我用 WorkBuddy + Obsidian 搭了一套个人专属知识库</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721649901452820516",
-   "url": "https://juejin.cn/post/7721649901452820516",
-   "title": "第 9 期：3D Tiles 瓦片集结构与 LOD 按需加载",
-   "content_html": "<p>第 9 期：3D Tiles 瓦片集结构与 LOD 按需加载</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722333134642003995",
-   "url": "https://juejin.cn/post/7722333134642003995",
-   "title": "绝了，Gemini Helium 刚发，全员免费还直接追平 Opus 5.5！",
-   "content_html": "<p>绝了，Gemini Helium 刚发，全员免费还直接追平 Opus 5.5！</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722080505214058531",
-   "url": "https://juejin.cn/post/7722080505214058531",
-   "title": "2026 大厂 Vibe Coding 面试新范式拆解与 5 步通关指南",
-   "content_html": "<p>2026 大厂 Vibe Coding 面试新范式拆解与 5 步通关指南</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722324092355739658",
-   "url": "https://juejin.cn/post/7722324092355739658",
-   "title": "商汤又发布一顶级模型，实测夯爆了",
-   "content_html": "<p>商汤又发布一顶级模型，实测夯爆了</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7722265167367045183",
-   "url": "https://juejin.cn/post/7722265167367045183",
-   "title": "订单 30 分钟未支付自动关闭：RabbitMQ、RocketMQ、Kafka 三套方案与幂等实战",
-   "content_html": "<p>订单 30 分钟未支付自动关闭：RabbitMQ、RocketMQ、Kafka 三套方案与幂等实战</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721940380473589814",
-   "url": "https://juejin.cn/post/7721940380473589814",
-   "title": "不搭后端、零文件上传：用纯前端 JS 手搓 30 合 1 隐私办公工具箱的 6 个硬核踩坑",
-   "content_html": "<p>不搭后端、零文件上传：用纯前端 JS 手搓 30 合 1 隐私办公工具箱的 6 个硬核踩坑</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7722423112956592137",
    "url": "https://juejin.cn/post/7722423112956592137",
    "title": "国产编程语言 MoonBit 融资 7000 万，AI 时代为什么还需要新的编程语言？",
    "content_html": "<p>国产编程语言 MoonBit 融资 7000 万，AI 时代为什么还需要新的编程语言？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
-   "id": "juejin-7721780962698559522",
-   "url": "https://juejin.cn/post/7721780962698559522",
-   "title": "规则腐化：长期运行的 AI 智能体如何让你的指令变僵",
-   "content_html": "<p>规则腐化：长期运行的 AI 智能体如何让你的指令变僵</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "id": "juejin-7721664752874979362",
+   "url": "https://juejin.cn/post/7721664752874979362",
+   "title": "Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型，我整理成了能自测的一张表",
+   "content_html": "<p>Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型，我整理成了能自测的一张表</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
-   "id": "juejin-7721944568182259754",
-   "url": "https://juejin.cn/post/7721944568182259754",
-   "title": "Hono：下一代超轻量多运行时 Web 框架，与传统框架有何不同？",
-   "content_html": "<p>Hono：下一代超轻量多运行时 Web 框架，与传统框架有何不同？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "id": "juejin-7722080505214058531",
+   "url": "https://juejin.cn/post/7722080505214058531",
+   "title": "2026 大厂 Vibe Coding 面试新范式拆解与 5 步通关指南",
+   "content_html": "<p>2026 大厂 Vibe Coding 面试新范式拆解与 5 步通关指南</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
-   "id": "juejin-7722037581017858063",
-   "url": "https://juejin.cn/post/7722037581017858063",
-   "title": "截图压掉 97%，token 一分没省",
-   "content_html": "<p>截图压掉 97%，token 一分没省</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "id": "juejin-7722320860983820339",
+   "url": "https://juejin.cn/post/7722320860983820339",
+   "title": "彻底成功！我用 WorkBuddy + Obsidian 搭了一套个人专属知识库",
+   "content_html": "<p>彻底成功！我用 WorkBuddy + Obsidian 搭了一套个人专属知识库</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
-   "id": "juejin-7721748634094125097",
-   "url": "https://juejin.cn/post/7721748634094125097",
-   "title": "MySQL 慢查询实战：一条 8 秒的订单 SQL，如何一步步压到 40ms？",
-   "content_html": "<p>MySQL 慢查询实战：一条 8 秒的订单 SQL，如何一步步压到 40ms？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "id": "juejin-7722149196346310710",
+   "url": "https://juejin.cn/post/7722149196346310710",
+   "title": "Anthropic 不让人研究预训练，7000 个仓库把它拉黑",
+   "content_html": "<p>Anthropic 不让人研究预训练，7000 个仓库把它拉黑</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
-   "id": "juejin-7721676198662455305",
-   "url": "https://juejin.cn/post/7721676198662455305",
-   "title": "DocumentFragment：为什么先装碎片，再一次性插进去？",
-   "content_html": "<p>DocumentFragment：为什么先装碎片，再一次性插进去？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721607552153518080",
-   "url": "https://juejin.cn/post/7721607552153518080",
-   "title": "智能体看得见网页吗？MDBench v2 发布",
-   "content_html": "<p>智能体看得见网页吗？MDBench v2 发布</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721595465024520227",
-   "url": "https://juejin.cn/post/7721595465024520227",
-   "title": "玩「代码成片」上头了，我用 Fotor Agent 一口气做了 3 条 MG 动画视频",
-   "content_html": "<p>玩「代码成片」上头了，我用 Fotor Agent 一口气做了 3 条 MG 动画视频</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
-  },
-  {
-   "id": "juejin-7721745282225160227",
-   "url": "https://juejin.cn/post/7721745282225160227",
-   "title": "同一个模型，桌面任务从 11 分钟缩到 2 分钟，Skydive 改了什么？",
-   "content_html": "<p>同一个模型，桌面任务从 11 分钟缩到 2 分钟，Skydive 改了什么？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "id": "juejin-7721694272118439955",
+   "url": "https://juejin.cn/post/7721694272118439955",
+   "title": "不看跑分：拿鹈鹕、连锁机关、坦克大战和机械表，实测 Claude 5.6",
+   "content_html": "<p>不看跑分：拿鹈鹕、连锁机关、坦克大战和机械表，实测 Claude 5.6</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   },
   {
    "id": "juejin-7722404239179726898",
    "url": "https://juejin.cn/post/7722404239179726898",
    "title": "既然有组件了，尤雨溪为什么还要设计插槽？",
    "content_html": "<p>既然有组件了，尤雨溪为什么还要设计插槽？</p>",
-   "date_published": "Thu, 24 Dec 2026 08:36:03 GMT"
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722265167367045183",
+   "url": "https://juejin.cn/post/7722265167367045183",
+   "title": "订单 30 分钟未支付自动关闭：RabbitMQ、RocketMQ、Kafka 三套方案与幂等实战",
+   "content_html": "<p>订单 30 分钟未支付自动关闭：RabbitMQ、RocketMQ、Kafka 三套方案与幂等实战</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722037581017858063",
+   "url": "https://juejin.cn/post/7722037581017858063",
+   "title": "截图压掉 97%，token 一分没省",
+   "content_html": "<p>截图压掉 97%，token 一分没省</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7721649901452820516",
+   "url": "https://juejin.cn/post/7721649901452820516",
+   "title": "第 9 期：3D Tiles 瓦片集结构与 LOD 按需加载",
+   "content_html": "<p>第 9 期：3D Tiles 瓦片集结构与 LOD 按需加载</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7721750000653746186",
+   "url": "https://juejin.cn/post/7721750000653746186",
+   "title": "从手机到车机、单片机：整理了 461 个开发项目后，我重新理解了跨平台",
+   "content_html": "<p>从手机到车机、单片机：整理了 461 个开发项目后，我重新理解了跨平台</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722347206410289202",
+   "url": "https://juejin.cn/post/7722347206410289202",
+   "title": "我懂个锤子，你看着办",
+   "content_html": "<p>我懂个锤子，你看着办</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722320783217639439",
+   "url": "https://juejin.cn/post/7722320783217639439",
+   "title": "用 AI 搭项目，前端到底怎么选？从全链路到选型的一次梳理",
+   "content_html": "<p>用 AI 搭项目，前端到底怎么选？从全链路到选型的一次梳理</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7721944568182259754",
+   "url": "https://juejin.cn/post/7721944568182259754",
+   "title": "Hono：下一代超轻量多运行时 Web 框架，与传统框架有何不同？",
+   "content_html": "<p>Hono：下一代超轻量多运行时 Web 框架，与传统框架有何不同？</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7721745282225160227",
+   "url": "https://juejin.cn/post/7721745282225160227",
+   "title": "同一个模型，桌面任务从 11 分钟缩到 2 分钟，Skydive 改了什么？",
+   "content_html": "<p>同一个模型，桌面任务从 11 分钟缩到 2 分钟，Skydive 改了什么？</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7721676198662455305",
+   "url": "https://juejin.cn/post/7721676198662455305",
+   "title": "DocumentFragment：为什么先装碎片，再一次性插进去？",
+   "content_html": "<p>DocumentFragment：为什么先装碎片，再一次性插进去？</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722340985144868927",
+   "url": "https://juejin.cn/post/7722340985144868927",
+   "title": "让 Agent 长在消息流里：事件驱动 Agent 的架构、SQL 与工程边界",
+   "content_html": "<p>让 Agent 长在消息流里：事件驱动 Agent 的架构、SQL 与工程边界</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722041049229344819",
+   "url": "https://juejin.cn/post/7722041049229344819",
+   "title": "追热点总慢半拍？我用GPT6.3重构了内容工作台",
+   "content_html": "<p>追热点总慢半拍？我用GPT6.3重构了内容工作台</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7721967598472609827",
+   "url": "https://juejin.cn/post/7721967598472609827",
+   "title": "美团这波真省心，直接把整个本地生活装进了 Personal Agent",
+   "content_html": "<p>美团这波真省心，直接把整个本地生活装进了 Personal Agent</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7721661866740564018",
+   "url": "https://juejin.cn/post/7721661866740564018",
+   "title": "牛批，TapNow 一下子发俩视频模型，卷麻了啊",
+   "content_html": "<p>牛批，TapNow 一下子发俩视频模型，卷麻了啊</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7721604285276766242",
+   "url": "https://juejin.cn/post/7721604285276766242",
+   "title": "每天 1 小时，21 天，9000 行：一个人用 AI 写完一个系统的真实账本",
+   "content_html": "<p>每天 1 小时，21 天，9000 行：一个人用 AI 写完一个系统的真实账本</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7721587175415119915",
+   "url": "https://juejin.cn/post/7721587175415119915",
+   "title": "面试官问我「Spring Boot 和 Spring 有什么区别」，我把天聊死了三次后，终于总结出了满分打法",
+   "content_html": "<p>面试官问我「Spring Boot 和 Spring 有什么区别」，我把天聊死了三次后，终于总结出了满分打法</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722026694421790758",
+   "url": "https://juejin.cn/post/7722026694421790758",
+   "title": "AI 写代码越来越快，为什么我们依然很忙？",
+   "content_html": "<p>AI 写代码越来越快，为什么我们依然很忙？</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722742431653740570",
+   "url": "https://juejin.cn/post/7722742431653740570",
+   "title": "团队用上 AI 半年，加班时长没降反升！",
+   "content_html": "<p>团队用上 AI 半年，加班时长没降反升！</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722413897471459337",
+   "url": "https://juejin.cn/post/7722413897471459337",
+   "title": "用 Codex 开发，强烈推荐掌握这 7 个技巧",
+   "content_html": "<p>用 Codex 开发，强烈推荐掌握这 7 个技巧</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722337407504810027",
+   "url": "https://juejin.cn/post/7722337407504810027",
+   "title": "CSS 之 布局",
+   "content_html": "<p>CSS 之 布局</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722320783217655823",
+   "url": "https://juejin.cn/post/7722320783217655823",
+   "title": "后端单体还是微服务？Redis、MQ、MySQL 什么时候才该上",
+   "content_html": "<p>后端单体还是微服务？Redis、MQ、MySQL 什么时候才该上</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
+  },
+  {
+   "id": "juejin-7722320783217016847",
+   "url": "https://juejin.cn/post/7722320783217016847",
+   "title": "我用代码放飞了 10000 架无人机，在 LibTV 上重建了重庆（附教程）",
+   "content_html": "<p>我用代码放飞了 10000 架无人机，在 LibTV 上重建了重庆（附教程）</p>",
+   "date_published": "Thu, 24 Dec 2026 15:53:39 GMT"
   }
  ]
 }
