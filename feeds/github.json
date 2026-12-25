@@ -2,133 +2,133 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-25 01:39:34）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-25 08:50:12）",
  "items": [
   {
    "id": "github-0",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "title": "ui-ux-pro-max-skill",
    "content_html": "<p>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-1",
    "url": "https://github.com/google-gemini/demolab",
    "title": "demolab",
    "content_html": "<p>Skills, prompts, and scripts used to build and reproduce Gemini model demos</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-2",
    "url": "https://github.com/google/skills",
    "title": "skills",
    "content_html": "<p>Agent Skills for Google products and technologies</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-3",
    "url": "https://github.com/NVIDIA/NOCA",
    "title": "NOCA",
    "content_html": "<p>NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-4",
    "url": "https://github.com/earendil-works/pi",
    "title": "pi",
    "content_html": "<p>AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-5",
    "url": "https://github.com/stablyai/orca",
    "title": "orca",
    "content_html": "<p>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-6",
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "title": "reverse-api-engineer",
    "content_html": "<p>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/f/prompts.chat",
    "title": "prompts.chat",
    "content_html": "<p>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-8",
    "url": "https://github.com/hacksider/Deep-Live-Cam",
    "title": "Deep-Live-Cam",
    "content_html": "<p>real time face swap and one-click video deepfake with only a single image</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-9",
    "url": "https://github.com/alibaba/open-code-review",
    "title": "open-code-review",
    "content_html": "<p>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-10",
    "url": "https://github.com/BerriAI/litellm",
    "title": "litellm",
    "content_html": "<p>The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-11",
    "url": "https://github.com/fastrepl/anarlog",
    "title": "anarlog",
    "content_html": "<p>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-12",
    "url": "https://github.com/anthropics/skills",
    "title": "skills",
    "content_html": "<p>Public repository for Agent Skills</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-13",
    "url": "https://github.com/pingdotgg/t3code",
    "title": "t3code",
    "content_html": "<p>The best way to control Claude Code, Codex and more from any computer or phone</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-14",
    "url": "https://github.com/anthropics/sandbox-runtime",
    "title": "sandbox-runtime",
    "content_html": "<p>A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-15",
    "url": "https://github.com/pydantic/monty",
    "title": "monty",
    "content_html": "<p>A secure Python sandbox, written in Rust, for code written by AI.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-16",
    "url": "https://github.com/Thysrael/Horizon",
    "title": "Horizon",
    "content_html": "<p>📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   },
   {
    "id": "github-17",
    "url": "https://github.com/x119/OpenIHU",
    "title": "OpenIHU",
    "content_html": "<p>Take control of your Volvo.</p>",
-   "date_published": "Fri, 25 Dec 2026 01:39:34 GMT"
+   "date_published": "Fri, 25 Dec 2026 08:50:12 GMT"
   }
  ]
 }
