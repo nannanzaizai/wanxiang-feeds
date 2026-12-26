@@ -2,112 +2,105 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-26 01:32:49）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-26 07:43:25）",
  "items": [
   {
    "id": "github-0",
-   "url": "https://github.com/Thysrael/Horizon",
-   "title": "Horizon",
-   "content_html": "<p>📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
-  },
-  {
-   "id": "github-1",
    "url": "https://github.com/ccch1mneyyy/dsh-Go",
    "title": "dsh-Go",
    "content_html": "<p>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-2",
+   "id": "github-1",
    "url": "https://github.com/google-gemini/demolab",
    "title": "demolab",
    "content_html": "<p>Skills, prompts, and scripts used to build and reproduce Gemini model demos</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-3",
+   "id": "github-2",
    "url": "https://github.com/alibaba/open-code-review",
    "title": "open-code-review",
    "content_html": "<p>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-4",
+   "id": "github-3",
    "url": "https://github.com/mlflow/mlflow",
    "title": "mlflow",
    "content_html": "<p>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-5",
+   "id": "github-4",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "title": "ui-ux-pro-max-skill",
    "content_html": "<p>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-6",
+   "id": "github-5",
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "title": "reverse-api-engineer",
    "content_html": "<p>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-7",
+   "id": "github-6",
    "url": "https://github.com/Gamer92000/echo-dot-assist",
    "title": "echo-dot-assist",
    "content_html": "<p>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-8",
+   "id": "github-7",
    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
    "title": "dsh-TUI",
    "content_html": "<p>DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-9",
+   "id": "github-8",
    "url": "https://github.com/pydantic/monty",
    "title": "monty",
    "content_html": "<p>A secure Python sandbox, written in Rust, for code written by AI.</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-10",
+   "id": "github-9",
    "url": "https://github.com/armanlife/arman-vpn-client",
    "title": "arman-vpn-client",
    "content_html": "<p>Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-11",
+   "id": "github-10",
    "url": "https://github.com/thesysdev/openui",
    "title": "openui",
    "content_html": "<p>The Open Standard for Generative UI</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-12",
+   "id": "github-11",
    "url": "https://github.com/BerriAI/litellm",
    "title": "litellm",
    "content_html": "<p>The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-13",
+   "id": "github-12",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "title": "agent-sprite-forge",
    "content_html": "<p>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   },
   {
-   "id": "github-14",
+   "id": "github-13",
    "url": "https://github.com/pingdotgg/t3code",
    "title": "t3code",
    "content_html": "<p>The best way to control Claude Code, Codex and more from any computer or phone</p>",
-   "date_published": "Sat, 26 Dec 2026 01:32:49 GMT"
+   "date_published": "Sat, 26 Dec 2026 07:43:25 GMT"
   }
  ]
 }
