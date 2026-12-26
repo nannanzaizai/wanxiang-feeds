@@ -1,8 +1,8 @@
 {
  "version": "https://jsonfeed.org/version/1.1",
  "title": "万象热榜索引",
- "generated_at": "2026-12-26 07:43:35",
- "total_items": 502,
+ "generated_at": "2026-12-26 14:48:56",
+ "total_items": 469,
  "feeds": [
   {
    "platform": "zhihu",
@@ -10,17 +10,17 @@
    "items": 30,
    "thumbs": 29,
    "file": "zhihu.json",
-   "bytes": 37784,
+   "bytes": 26487,
    "img_fixed": 0,
    "img_dropped": 0
   },
   {
    "platform": "weibo",
    "name": "微博热搜",
-   "items": 52,
+   "items": 51,
    "thumbs": 0,
    "file": "weibo.json",
-   "bytes": 18933,
+   "bytes": 18520,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -30,7 +30,7 @@
    "items": 100,
    "thumbs": 100,
    "file": "bilibili.json",
-   "bytes": 45844,
+   "bytes": 45792,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -40,17 +40,17 @@
    "items": 50,
    "thumbs": 50,
    "file": "toutiao.json",
-   "bytes": 24422,
+   "bytes": 24474,
    "img_fixed": 0,
    "img_dropped": 0
   },
   {
    "platform": "douyin",
    "name": "抖音热榜",
-   "items": 48,
+   "items": 50,
    "thumbs": 0,
    "file": "douyin.json",
-   "bytes": 11925,
+   "bytes": 12527,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -60,7 +60,7 @@
    "items": 50,
    "thumbs": 0,
    "file": "juejin.json",
-   "bytes": 17461,
+   "bytes": 18073,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -70,7 +70,7 @@
    "items": 14,
    "thumbs": 0,
    "file": "github.json",
-   "bytes": 5092,
+   "bytes": 4573,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -87,10 +87,10 @@
   {
    "platform": "36kr",
    "name": "36氪热榜",
-   "items": 50,
-   "thumbs": 50,
+   "items": 16,
+   "thumbs": 16,
    "file": "36kr.json",
-   "bytes": 22447,
+   "bytes": 7460,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -100,7 +100,7 @@
    "items": 48,
    "thumbs": 48,
    "file": "ithome.json",
-   "bytes": 19052,
+   "bytes": 19001,
    "img_fixed": 0,
    "img_dropped": 0
   },
@@ -110,15 +110,15 @@
    "items": 20,
    "thumbs": 20,
    "file": "thepaper.json",
-   "bytes": 7826,
+   "bytes": 7687,
    "img_fixed": 0,
    "img_dropped": 0
   }
  ],
  "merged": {
   "file": "all.json",
-  "items": 495,
-  "bytes": 254379,
+  "items": 461,
+  "bytes": 226044,
   "platforms": 11
  }
 }
