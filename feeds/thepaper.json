@@ -2,147 +2,147 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "澎湃新闻",
  "home_page_url": "https://www.thepaper.cn/",
- "description": "澎湃热榜（via DailyHotApi · 生成于 2026-12-27 09:18:26）",
+ "description": "澎湃热榜（via DailyHotApi · 生成于 2026-12-27 16:30:37）",
  "items": [
-  {
-   "id": "thepaper-34777148",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34777148",
-   "title": "沉案有声｜入室抢婴案受害人姜甲儒妈妈：浇灌枯苗，一场余生的修复",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798169611924_Aab6Qy_1798169612120.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
-  },
-  {
-   "id": "thepaper-34793164",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34793164",
-   "title": "马上评｜“最帅院士”出圈，不如关注科学本身",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798280098956_Cr8Hwx_1798280099205.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
-  },
-  {
-   "id": "thepaper-34793909",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34793909",
-   "title": "言短意长丨省厅邀请“渔猎齐哥”座谈，传递开门纳谏诚意",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798289634158_FkzdNa_1798289634543.jpg\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
-  },
-  {
-   "id": "thepaper-34793801",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34793801",
-   "title": "美国古巴紧张局势加剧，美军舰现身古巴近海",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798287932862_6XATDr_1798287933037.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
-  },
   {
    "id": "thepaper-34791490",
    "url": "https://www.thepaper.cn/newsDetail_forward_34791490",
    "title": "澎湃评论年终策划︱笨拙如草木，也能穿越“功利”的泥沼",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798333436000_3KtET6_1798333741867.jpg\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
+  },
+  {
+   "id": "thepaper-34796747",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34796747",
+   "title": "澎湃评论年终策划︱在“奇点”到来之前，主动权仍在人类一边",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798348567254_NWQYNm_1798348567392.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
    "id": "thepaper-34796475",
    "url": "https://www.thepaper.cn/newsDetail_forward_34796475",
    "title": "陕西一校回应“强制办饭卡每月余额清零”：餐费据实结算，退费留痕",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798341345031_dE2E6R_1798341345180.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
    "id": "thepaper-34796367",
    "url": "https://www.thepaper.cn/newsDetail_forward_34796367",
    "title": "捐给秋霞圃公园的祖传瓷器不见了？官方通报：会同相关部门开展联合调查",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798339994027_6RZf7E_1798339994248.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
    "id": "thepaper-34796281",
    "url": "https://www.thepaper.cn/newsDetail_forward_34796281",
    "title": "澎湃回声｜换新燃气表违规收费，四川梓潼已向545户退费45万余元",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798343580275_6zhBZW_1798343580443.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
-  },
-  {
-   "id": "thepaper-34793440",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34793440",
-   "title": "普京签署总统令征兵28.6万人，释放何种信号？",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798282802741_3p1sEE_1798282802985.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
    "id": "thepaper-34795804",
    "url": "https://www.thepaper.cn/newsDetail_forward_34795804",
    "title": "维普回应AI生成率检测结果悬殊争议：检测报告仅供参考，不应替代人工判断",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798331161435_ntbiTM_1798331161658.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
-  },
-  {
-   "id": "thepaper-34796222",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34796222",
-   "title": "圆桌｜古巴国家主席誓言不会投降，“委内瑞拉模式”在古巴行得通吗？",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798337151623_htTia5_1798337151855.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
    "id": "thepaper-34795608",
    "url": "https://www.thepaper.cn/newsDetail_forward_34795608",
    "title": "高盛：今年存储芯片价格暴涨300%，明年电脑价格再涨10%",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798327704926_f4bwdw_1798327705134.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
+  },
+  {
+   "id": "thepaper-34796222",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34796222",
+   "title": "圆桌｜古巴国家主席誓言不会投降，“委内瑞拉模式”在古巴行得通吗？",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798337151623_htTia5_1798337151855.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
+  },
+  {
+   "id": "thepaper-34797190",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34797190",
+   "title": "央视起底“不怕查”的物流园：检查前有人通风报信，商户停工清扫迎检",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798361097640_E8FZaK_1798361097974.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
    "id": "thepaper-34753332",
    "url": "https://www.thepaper.cn/newsDetail_forward_34753332",
    "title": "气候资讯｜12月全球前沿气候科学研究&极端天气气候事件",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798091809974_AeJXhM_1798091809974.jpg\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
+  },
+  {
+   "id": "thepaper-34797502",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34797502",
+   "title": "言短意长｜让孩子体谅父母的辛劳，不应从调查家庭收入开始",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798362692834_BCNash_1798362693129.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
    "id": "thepaper-34794323",
    "url": "https://www.thepaper.cn/newsDetail_forward_34794323",
    "title": "售价39.9元低于鲜牛腱进价，湖北广水一超市卤牛腱子被查出是纯猪肉",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798293935695_PcSkHp_1798293935888.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
-  },
-  {
-   "id": "thepaper-34793046",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34793046",
-   "title": "做好元旦春节期间正风肃纪工作，中纪委印发通知",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798276434944_wmtmjT_1798276435162.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
-  },
-  {
-   "id": "thepaper-34794324",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34794324",
-   "title": "我国日均Token调用量突破1200万亿",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798294205394_WApYfk_1798294205610.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
-  },
-  {
-   "id": "thepaper-34793441",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34793441",
-   "title": "上海领导干部学习贯彻党的二十届五中全会精神专题研讨班开班，张国清作专题报告",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798284170996_MwPW45_1798284171199.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
    "id": "thepaper-34796468",
    "url": "https://www.thepaper.cn/newsDetail_forward_34796468",
    "title": "上海今晨气温创今年新低：市区-1.7℃，崇明-6.9℃",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798341081552_hjytbT_1798341081705.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
    "id": "thepaper-34730185",
    "url": "https://www.thepaper.cn/newsDetail_forward_34730185",
    "title": "2026年度AI相关思想事件盘点：技术繁荣，文化沉沦？",
    "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1797575729714_QtyHKZ_1797575729887.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   },
   {
-   "id": "thepaper-34794608",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34794608",
-   "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
-   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798298552429_EcHsnz_1798298552661.png\" />",
-   "date_published": "Sun, 27 Dec 2026 09:18:26 GMT"
+   "id": "thepaper-34796711",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34796711",
+   "title": "美军机集结路线曝光，古巴领导人：在做准备，不会措手不及",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798344324991_Kjf5Wx_1798344325220.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
+  },
+  {
+   "id": "thepaper-34797541",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34797541",
+   "title": "商务部：对美两起贸易壁垒调查结论将适时公布",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798362416779_5Nt1b3_1798362417026.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
+  },
+  {
+   "id": "thepaper-34798190",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34798190",
+   "title": "江西省委原常委、原常务副省长任珠峰被查",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798373436289_25S6fF_1798373436471.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
+  },
+  {
+   "id": "thepaper-34797032",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34797032",
+   "title": "塞尔维亚举行总统选举：投票于27日7时开始，将于20时结束",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798351822124_NAXFcj_1798351822323.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
+  },
+  {
+   "id": "thepaper-34797405",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34797405",
+   "title": "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798360459263_f628zT_1798360459481.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
+  },
+  {
+   "id": "thepaper-34797079",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34797079",
+   "title": "言短意长丨用AI攒深度长文，AI不会替你背侵权责任",
+   "content_html": "<img src=\"https://imgpai.thepaper.cn/newpai/image/media/1798352945847_DzyJTP_1798352946029.png\" />",
+   "date_published": "Sun, 27 Dec 2026 16:30:37 GMT"
   }
  ]
 }
