@@ -2,84 +2,84 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-29 17:50:14）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-29 23:21:24）",
  "items": [
   {
    "id": "github-0",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "title": "agent-sprite-forge",
    "content_html": "<p>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-1",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "title": "Decepticon",
    "content_html": "<p>Autonomous Hacking Agent for Red Team</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-2",
    "url": "https://github.com/Thysrael/Horizon",
    "title": "Horizon",
    "content_html": "<p>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-3",
    "url": "https://github.com/thisnick/agent-wechat",
    "title": "agent-wechat",
    "content_html": "<p>Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-4",
    "url": "https://github.com/shinyobjectz/raea",
    "title": "raea",
    "content_html": "<p>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-5",
    "url": "https://github.com/infiniflow/ragflow",
    "title": "ragflow",
    "content_html": "<p>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-6",
    "url": "https://github.com/Panniantong/Agent-Reach",
    "title": "Agent-Reach",
    "content_html": "<p>Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/mattpocock/skills",
    "title": "skills",
    "content_html": "<p>Skills for Real Engineers. Straight from my .agents directory.</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-8",
    "url": "https://github.com/pbakaus/impeccable",
    "title": "impeccable",
    "content_html": "<p>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-9",
    "url": "https://github.com/HeyPuter/everything",
    "title": "everything",
    "content_html": "<p>We're rebuilding and open-sourcing the world’s software from scratch.</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   },
   {
    "id": "github-10",
    "url": "https://github.com/NousResearch/hermes-agent",
    "title": "hermes-agent",
    "content_html": "<p>The agent that grows with you</p>",
-   "date_published": "Tue, 29 Dec 2026 17:50:14 GMT"
+   "date_published": "Tue, 29 Dec 2026 23:21:24 GMT"
   }
  ]
 }
