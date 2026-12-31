@@ -2,84 +2,84 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-31 15:38:35）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2026-12-31 21:47:18）",
  "items": [
   {
    "id": "github-0",
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "title": "agent-sprite-forge",
    "content_html": "<p>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-1",
    "url": "https://github.com/mattpocock/skills",
    "title": "skills",
    "content_html": "<p>Skills for Real Engineers. Straight from my .agents directory.</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-2",
    "url": "https://github.com/KeygraphHQ/shannon",
    "title": "shannon",
    "content_html": "<p>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-3",
    "url": "https://github.com/opendatalab/MinerU",
    "title": "MinerU",
    "content_html": "<p>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-4",
    "url": "https://github.com/soxoj/maigret",
    "title": "maigret",
    "content_html": "<p>🕵️‍♂️ Collect a dossier on a person by username from 30K websites</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-5",
    "url": "https://github.com/firecrawl/firecrawl",
    "title": "firecrawl",
    "content_html": "<p>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-6",
    "url": "https://github.com/shinyobjectz/raea",
    "title": "raea",
    "content_html": "<p>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/hatchet-dev/hatchet",
    "title": "hatchet",
    "content_html": "<p>🪓 An orchestration engine for background tasks, AI agents, and durable workflows</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-8",
    "url": "https://github.com/bytedance/deer-flow",
    "title": "deer-flow",
    "content_html": "<p>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-9",
    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
    "title": "nv-uefi-unlocker",
    "content_html": "<p>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   },
   {
    "id": "github-10",
    "url": "https://github.com/OpenBMB/MiniCPM-o",
    "title": "MiniCPM-o",
    "content_html": "<p>See, listen, and speak while thinking and acting.</p>",
-   "date_published": "Thu, 31 Dec 2026 15:38:35 GMT"
+   "date_published": "Thu, 31 Dec 2026 21:47:18 GMT"
   }
  ]
 }
