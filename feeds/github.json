@@ -2,112 +2,112 @@
  "version": "https://jsonfeed.org/version/1.1",
  "title": "github 趋势",
  "home_page_url": "https://github.com/trending?since=daily",
- "description": "GitHub Trending（via DailyHotApi · 生成于 2027-01-01 18:07:13）",
+ "description": "GitHub Trending（via DailyHotApi · 生成于 2027-01-01 23:29:38）",
  "items": [
   {
    "id": "github-0",
    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
    "title": "nv-uefi-unlocker",
    "content_html": "<p>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-1",
    "url": "https://github.com/mattpocock/skills",
    "title": "skills",
    "content_html": "<p>Skills for Real Engineers. Straight from my .agents directory.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-2",
    "url": "https://github.com/firecrawl/firecrawl",
    "title": "firecrawl",
    "content_html": "<p>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-3",
    "url": "https://github.com/t8y2/motty",
    "title": "motty",
    "content_html": "<p>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-4",
    "url": "https://github.com/AlexsJones/llmfit",
    "title": "llmfit",
    "content_html": "<p>Hundreds of models & providers. One command to find what runs on your hardware.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-5",
    "url": "https://github.com/OpenBMB/MiniCPM-o",
    "title": "MiniCPM-o",
    "content_html": "<p>See, listen, and speak while thinking and acting.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-6",
    "url": "https://github.com/KeygraphHQ/shannon",
    "title": "shannon",
    "content_html": "<p>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-7",
    "url": "https://github.com/soxoj/maigret",
    "title": "maigret",
    "content_html": "<p>🕵️‍♂️ Collect a dossier on a person by username from 30K websites</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-8",
    "url": "https://github.com/google/osv-scanner",
    "title": "osv-scanner",
    "content_html": "<p>Vulnerability scanner written in Go which uses the data provided by https://osv.dev</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-9",
    "url": "https://github.com/LadybirdBrowser/ladybird",
    "title": "ladybird",
    "content_html": "<p>Truly independent web browser</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-10",
    "url": "https://github.com/unslothai/unsloth",
    "title": "unsloth",
    "content_html": "<p>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-11",
    "url": "https://github.com/huggingface/speech-to-speech",
    "title": "speech-to-speech",
    "content_html": "<p>Build voice agents with open-source models</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-12",
    "url": "https://github.com/hatchet-dev/hatchet",
    "title": "hatchet",
    "content_html": "<p>🪓 An orchestration engine for background tasks, AI agents, and durable workflows</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-13",
    "url": "https://github.com/NVIDIA/SkillEvaluator",
    "title": "SkillEvaluator",
    "content_html": "<p>Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   },
   {
    "id": "github-14",
    "url": "https://github.com/DavidHDev/react-bits",
    "title": "react-bits",
    "content_html": "<p>The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.</p>",
-   "date_published": "Fri, 01 Jan 2027 18:07:13 GMT"
+   "date_published": "Fri, 01 Jan 2027 23:29:38 GMT"
   }
  ]
 }
